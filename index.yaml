@@ -1,0 +1,29 @@
+# For documentation and available settings, see
+# https://github.com/srid/emanote/blob/master/emanote/default/index.yaml
+
+page:
+  siteTitle: Rol
+  siteUrl: rol.davidslt.es
+
+template:
+  theme: blue
+
+  # You can add your own variables here, like editBaseUrl.
+  # See after-note.tpl to see where editBaseUrl gets used.
+  editBaseUrl: https://github.com/DavSanchez/rol/edit/master
+
+  # Uncomment this to get neuron-style pages
+  uptree:
+    enable: true
+  sidebar:
+    enable: true
+    collapsed: false
+  toc:
+    enable: true
+  breadcrumbs:
+    enable: true
+  # base:
+  #   containerClass: container mx-auto max-w-screen-lg
+
+  # If you are hosting on GitLab Pages, you may want to remove this.
+  urlStrategy: pretty
