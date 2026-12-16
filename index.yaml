@@ -6,7 +6,7 @@ page:
   siteUrl: rol.davidslt.es
 
 template:
-  theme: amber
+  theme: green
 
   # You can add your own variables here, like editBaseUrl.
   # See after-note.tpl to see where editBaseUrl gets used.
