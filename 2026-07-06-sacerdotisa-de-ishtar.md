@@ -174,6 +174,50 @@ la sección siguiente. No obtienen ningún bonificador al daño al subir de nive
 No pueden encadenar golpes (*cleave*) tras derribar a un enemigo,
 independientemente de su nivel.
 
+### Progresión de nivel
+
+| Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros |
+|------:|------------:|--------|---:|-------:|----------:|-------:|----------:|------------:|---------:|
+| 1 | 0 | Novicia | 1d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
+| 2 | 2.000 | Hija | 2d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
+| 3 | 4.000 | Hermana-Iniciada | 3d4 | 10+ | 12+ | 9+ | 15+ | 12+ | 14+ |
+| 4 | 8.000 | Hermana | 4d4 | 9+ | 12+ | 9+ | 15+ | 12+ | 14+ |
+| 5 | 16.000 | Hermana-Discípula | 5d4 | 9+ | 11+ | 8+ | 14+ | 11+ | 13+ |
+| 6 | 32.000 | Sacerdotisa | 6d4 | 9+ | 11+ | 8+ | 14+ | 11+ | 13+ |
+| 7 | 65.000 | Madre | 7d4 | 8+ | 10+ | 7+ | 13+ | 10+ | 12+ |
+| 8 | 130.000 | Madre Reverenciada | 8d4 | 8+ | 10+ | 7+ | 13+ | 10+ | 12+ |
+| 9 | 230.000 | Matriarca | 9d4 | 8+ | 9+ | 6+ | 12+ | 9+ | 11+ |
+| 10 | 330.000 | Matriarca de 10.º nivel | 9d4 + 1* | 7+ | 9+ | 6+ | 12+ | 9+ | 11+ |
+| 11 | 430.000 | Matriarca de 11.º nivel | 9d4 + 2* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
+| 12 | 530.000 | Matriarca de 12.º nivel | 9d4 + 3* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
+| 13 | 630.000 | Matriarca de 13.º nivel | 9d4 + 4* | 6+ | 7+ | 4+ | 10+ | 7+ | 9+ |
+| 14 | 730.000 | Suma Sacerdotisa | 9d4 + 5* | 6+ | 7+ | 4+ | 10+ | 7+ | 9+ |
+
+\* Sin ajuste por Constitución a este bonificador plano.
+
+La progresión de experiencia, títulos y conjuros es la de la *Priestess*
+estándar; el rango de Madre (7.º nivel) coincide con el horizonte que fija el
+precepto de Desposada con la Diosa.
+
+### Conjuros por nivel
+
+| Nivel | 1.º | 2.º | 3.º | 4.º | 5.º | 6.º |
+|------:|----:|----:|----:|----:|----:|----:|
+| 1 | 2 | – | – | – | – | – |
+| 2 | 3 | – | – | – | – | – |
+| 3 | 3 | 2 | – | – | – | – |
+| 4 | 3 | 3 | – | – | – | – |
+| 5 | 3 | 3 | 2 | – | – | – |
+| 6 | 3 | 3 | 3 | – | – | – |
+| 7 | 5 | 3 | 3 | 2 | – | – |
+| 8 | 5 | 5 | 3 | 3 | – | – |
+| 9 | 5 | 5 | 5 | 3 | 2 | – |
+| 10 | 5 | 5 | 5 | 5 | 3 | – |
+| 11 | 6 | 5 | 5 | 5 | 3 | 2 |
+| 12 | 6 | 6 | 5 | 5 | 5 | 3 |
+| 13 | 6 | 6 | 6 | 5 | 5 | 3 |
+| 14 | 6 | 6 | 6 | 6 | 5 | 5 |
+
 ## Los preceptos: el corazón narrativo
 
 La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
@@ -226,7 +270,7 @@ hospitalidad o los juramentos pronunciados en el lecho.
 
 ### 5. Desposada con la Diosa
 
-Hasta alcanzar el rango de Suma Sacerdotisa (7.º nivel), la sacerdotisa
+Hasta alcanzar el rango de Madre (7.º nivel), la sacerdotisa
 pertenece a Ishtar. Solo puede tener actividad sexual cuando esta genere
 beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
 
@@ -234,7 +278,7 @@ beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
 - **Mantener una relación romántica exclusiva.** El vínculo exclusivo divide la
   devoción debida a la diosa.
 - **Tener hijos.** Debe recurrir a infusiones herbales o purificación divina para
-  permanecer estéril hasta alcanzar el rango de Suma Sacerdotisa (7.º nivel);
+  permanecer estéril hasta alcanzar el rango de Madre (7.º nivel);
   si concibe, el destino de la criatura queda en manos del templo.
 
 ### 6. Abundancia y Voluntad de la Diosa
