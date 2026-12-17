@@ -267,6 +267,55 @@ Lore of Aura*) y Sincretismo (*Syncretism*).
   parlamentar con criaturas que no se sientan atraídas por ella; pero quien tenga
   Seducción no debería contar con las dos a la vez.
 
+### Plantillas de clase
+
+| 3d6 | Plantilla | Competencias | Equipo inicial |
+|-----|-----------|--------------|----------------|
+| 3–4 | Ermitaña (*Anchorite*) | Magia silenciosa (*Quiet Magic*), Supervivencia (*Survival*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, capa de piel de animal, cinturón de cuero, banda de cuero para el pecho, taparrabos, velo escarlata, botas altas, saco pequeño, odre, 1 semana de raciones de hierro, 7 po (carga 1 4/6 st) |
+| 5–6 | Oráculo (*Oracle*) | Profecía (*Prophecy*), Interpretar: narración (*Performance (storytelling)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), dardos (5), chitón escarlata, velo escarlata, sandalias, saco pequeño, frasco de agua bendita, odre, 1 semana de raciones de hierro, 4 po (carga 1 5/6 st) |
+| 7–8 | Cantora (*Chantress*) | Música mágica (*Magical Music*), Interpretar: canto (*Performance (singing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, tocado de sacerdotisa (20 po), chitón escarlata, fajín dorado, velo escarlata, botas altas, mochila, odre, 2 semanas de raciones de hierro, 17 po (carga 2 4/6 st) |
+| 9–10 | Consejera (*Canoness*) | Contemplación (*Contemplation*), Teología 2 (*Theology 2*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), chitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, frasco de agua bendita, odre, 1 semana de raciones de hierro, 15 po (carga 1 5/6 st) |
+| 11–12 | Sanadora (*Medician*) | Imposición de manos (*Laying on Hands*), Curación (*Healing*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, chitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, 2 lb de leña amarga (*bitterwood*), 2 lb de cardo bendito (*blessed thistle*), 2 lb de consuelda (*comfrey*), 2 de cola de caballo (*horsetail*), odre, 1 semana de raciones de hierro (carga 3 st) |
+| 13–14 | Cortesana del Velo (*Beatific*) | Escuchar a escondidas (*Eavesdropping*), Interpretar: danza (*Performance (dancing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), látigo, tocado de sacerdotisa (20 po), chitón escarlata, fajín de seda dorado y velo, botas altas, mochila, frasco de agua bendita, odre, 2 semanas de raciones de hierro, 24 po (carga 2 5/6 st) |
+| 15–16 | Misionera (*Missionary*) | Maestría en encantamientos e ilusiones (*Mastery of Enchantments & Illusions*), Idioma (*Language*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), chitón de seda escarlata, fajín de seda escarlata, velo escarlata, botas altas, mochila, frasco de agua bendita, libro sagrado (*Los Himnos del Lucero Vespertino*), odre, 1 semana de raciones de hierro, 12 po (carga 2 2/6 st) |
+| 17–18 | Portadora del Lucero (*Lightbringer*) | Bendición divina (*Divine Blessing*), Liderazgo (*Leadership*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, chitón de seda escarlata, fajín de seda dorado, velo escarlata, botas altas, caballo ligero de montar, equipo y silla de montar, 2 alforjas de cuero, odre, 1 semana de raciones de hierro, 2 po (carga 3/6 st con las alforjas y las raciones en el caballo) |
+
+Notas: las plantillas parten de las de la sacerdotisa estándar (RR p. 66), con el
+mismo reparto de una competencia de clase y una general. La lista de armas se
+apoya en las dos clases divinas del artículo «Behind the Veil» de *Axioms* 11:
+
+- El **veildancer nobirano** (*Nobiran Veildancer*, p. 4), la orden secreta de
+  Ianna, la diosa del amor y la guerra del Imperio Auranés —el equivalente de
+  Ishtar en la ambientación por defecto de ACKS—: más marcial que esta variante,
+  pero con la misma estética de velo y de cortesana sagrada, y con dagas,
+  espadas, dardos y látigo entre sus armas.
+- La **sacerdotisa de Nasga** (*Priestess of Nasga*, p. 10), más oscura, pero con
+  el mismo perfil de combate que esta variante (d4, sin armadura, ataque lento,
+  salvaciones de cruzado): solo pelea con dardos, dagas, porras o látigos.
+
+La variante se queda con esas cuatro armas de Nasga, que además están entre las
+diez de la selección restringida de un Fighting 0 (bola, cesto, garrote, daga,
+dardo, red, porra, honda, bastón y látigo; JJ p. 290) y son todas del Manual
+(RR p. 126): dardos (1d4, 1/6 st, 2 po), dagas (1d4, 1/6 st, 3 po), porras (1d4,
+1/6 st, 1 po, incapacitante: +2 a las maniobras de incapacitación) y látigo
+(1d2, 1/6 st, 5 po). Ninguna plantilla lleva bastón —la sacerdotisa de Ishtar no tiene
+competencia con él, y el estilo a dos manos de la *Priestess* está trocado en
+Percibir intenciones—; como todas las armas pesan 1/6 st frente a la 1 st del
+bastón sustituido, las cargas son algo menores que en el Manual y se han
+recalculado con la tabla de equipo (RR pp. 126-130); el sobrante en monedas se ha
+ajustado por la diferencia de precio con el bastón. La Sanadora no lleva monedas, como en el
+Manual: su daga cuesta 2 po más que el bastón que sustituye. El chitón y el velo
+escarlata, como el ajuar de aseo (kohl, aceites), se cuentan como vestidura
+puesta, igual que el tocado, y no suman carga; el modelo de chitón y velo
+escarlata viene también del veildancer (*Axioms* 11, p. 6). La Cortesana del Velo
+sustituye a la Beatífica: como Belleza Cautivadora y Seducción ya conceden Aura
+mística y Seducción, la plantilla reparte esas selecciones en Escuchar a
+escondidas (clase) e Interpretar: danza (general), que sí le aportan algo; su
+látigo es el mismo que lleva la plantilla *Seductive Villainess* de la Sacerdotisa
+de Nasga (Axioms 11, p. 11), y el veildancer también lo incluye entre sus armas.
+La Sanadora conserva Imposición de manos: al no ser ya un poder de clase, la
+competencia es la única forma de sanar por imposición de manos.
+
 ## Los preceptos: el corazón narrativo
 
 La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
