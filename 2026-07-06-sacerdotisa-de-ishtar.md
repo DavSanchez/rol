@@ -47,11 +47,13 @@ cortesanas consagradas.
 
 | Aspecto | Detalle |
 |---------|---------|
-| **Requisito** | Sabiduría 13+ |
+| **Atributo clave** | Voluntad (*WIL*) y Carisma (*CHA*), 9+ en ambos |
+| **Requisitos** | Ninguno |
 | **DG** | 1d4 por nivel |
 | **Armadura** | Ninguna — sin armadura ni escudos |
-| **Armas** | Estiletes, dagas, dardos, cuchillos arrojadizos |
-| **Ataque y salvaciones** | Como mago (*mage*) |
+| **Armas** | Dardos, dagas, porras y látigos |
+| **Ataque** | 10+ a niveles 1–3, mejorando 2 puntos cada 6 niveles |
+| **Salvaciones** | Como cruzado: 13+/10+/16+/13+/15+ a niveles 1–2, mejorando 2 puntos cada 4 niveles |
 
 Sin armadura y con d4 de golpe, una sacerdotisa de Ishtar no está hecha para el
 combate cuerpo a cuerpo. Su fuerza reside en alterar reacciones sociales,
@@ -101,6 +103,76 @@ de una criatura inteligente que pueda sentirse atraída por ella:
 Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
 provocada, esta entra inmediatamente en frenesí. Es un poder de control social
 y posicionamiento táctico, no de golpear en primera línea.
+
+### Percibir intenciones (*Perceive Intentions*)
+
+No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al trocar el
+estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
+poder de clase (JJ p. 291 y p. 322), y es también el poder que el veildancer
+nobirano de Ianna recibe a 4.º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
+las intenciones ajenas por mínimas variaciones del lenguaje corporal, la
+inflexión de la voz y la respuesta nerviosa: **siempre conoce el resultado exacto
+de la reacción** de las criaturas con las que interactúa (Hostil, Antipática,
+Neutral, Indiferente o Amistosa), aunque intenten mentir u ocultar su reacción.
+Las criaturas con **CAR superior a su VOL** son inmunes a este poder (y ella sabe
+que lo son).
+
+## La clase según el Manual
+
+|  |  |
+|-------------------------|-----------------------------------------------------|
+| **Atributo clave** | Voluntad (*WIL*) y Carisma (*CHA*) |
+| **Requisitos** | Ninguno (mínimo 9 en los atributos clave) |
+| **Dados de golpe** | 1d4 |
+| **Nivel máximo** | 14 |
+
+Las sacerdotisas son mujeres humanas que se han dedicado al servicio de una
+diosa. A diferencia de los cruzados, que reciben instrucción en el arte de la
+guerra, las sacerdotisas pertenecen a órdenes no militares y se consagran al
+lanzamiento de conjuros, al ministerio y a la oración. En los Antiguos Imperios,
+las sacerdotisas de Ishtar pertenecen al Templo del Velo, la orden de las
+cortesanas sagradas y consejeras de las grandes casas nobles. La mayoría de las
+sacerdotisas no se convierte en aventurera, pero cada año unas pocas mujeres son
+enviadas desde sus templos al mundo por orden de las matriarcas. Muchas caen
+presa del mundo o de sus tentaciones, pero unas pocas ascienden en poder y
+amplían el alcance e influencia de su orden.
+
+Los poderes de clase con los que se empieza a jugar son los tres descritos más
+arriba —Belleza Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y
+Provocar la Pasión (*Provoke the Passion*)—, que sustituyen a Consolación
+(*Consolation*), Diplomacia (*Diplomacy*) e Imposición de Manos (*Lay on Hands*),
+más Percibir intenciones (*Perceive Intentions*), descrito arriba, que no
+sustituye a ningún poder: la sacerdotisa lo obtiene al trocar el estilo de lucha
+a dos manos (el del bastón en la sacerdotisa estándar). La magia divina (*Divine
+Magic*), la pureza del cuerpo (*Purity of the Body*) y la
+teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
+de su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas
+las mágicas— y ha recibido instrucción religiosa en su templo, de modo que
+identifica automáticamente los símbolos, las firmas de conjuros, los atavíos y
+las fiestas sagradas de su fe, y reconoce los de otras religiones con una tirada
+de competencia de 11+. Su repertorio de conjuros es el de su templo, no el del
+cruzado.
+
+### Características de combate
+
+Como sanadoras y misioneras de su diosa, las sacerdotisas reciben escaso
+entrenamiento de combate.
+
+**Competencias de combate:** Las sacerdotisas tienen competencia con dardos,
+dagas, porras y látigos. No tienen competencia con armadura.
+Tienen competencia con los estilos de lucha de arma única y arma a distancia
+(*missile weapon*), comunes a todas las clases, pero no con el estilo a dos
+manos, el de arma doble ni el de arma y escudo. El estilo a dos manos que la
+sacerdotisa estándar gasta en el bastón se ha trocado en su poder de clase
+Percibir intenciones (*Perceive Intentions*).
+
+**Progresión de combate:** Las sacerdotisas mejoran su tirada de ataque solo dos
+puntos cada seis niveles de experiencia: 10+ en los niveles 1–3, 9+ en 4–6, 8+ en
+7–9, 7+ en 10–12 y 6+ en 13–14. Mejoran sus tiradas de salvación dos puntos cada
+cuatro niveles de experiencia (como un cruzado); el detalle está en la tabla de
+la sección siguiente. No obtienen ningún bonificador al daño al subir de nivel.
+No pueden encadenar golpes (*cleave*) tras derribar a un enemigo,
+independientemente de su nivel.
 
 ## Los preceptos: el corazón narrativo
 
