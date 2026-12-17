@@ -218,6 +218,55 @@ precepto de Desposada con la Diosa.
 | 13 | 6 | 6 | 6 | 5 | 5 | 3 |
 | 14 | 6 | 6 | 6 | 6 | 5 | 5 |
 
+### Competencias de clase
+
+**Progresión de competencias:** A 1.er nivel, la sacerdotisa elige una competencia
+de clase de su lista y una competencia general de la lista general. Elige una
+competencia de clase adicional a 4.º, 8.º y 12.º nivel, y una competencia general
+adicional a 5.º, 9.º y 13.º nivel.
+
+**Lista de competencias de clase de la Sacerdotisa de Ishtar:** Alquimia
+(*Alchemy*), Amistad con las bestias (*Beast Friendship*), Bendición divina
+(*Divine Blessing*), Conocimiento (*Knowledge*), Contemplación (*Contemplation*),
+Curación (*Healing*), Cuidado de animales (*Animal Husbandry*), Diletantismo
+arcano (*Arcane Dabbling*), Entrenamiento con armaduras (*Armor Training*),
+Erudición (*Loremastery*), Escuchar a escondidas (*Eavesdropping*), Familiar
+(*Familiar*), Imposición de manos (*Laying on Hands*), Ingeniería mágica
+(*Magical Engineering*), Interpretar (*Performance*), Lanzamiento imperturbable
+(*Unflappable Casting*), Magia silenciosa (*Quiet Magic*), Maestría en
+encantamientos e ilusiones (*Mastery of Enchantments & Illusions*), Música
+mágica (*Magical Music*), Naturalismo (*Naturalism*), Percibir el mal (*Sensing
+Evil*), Percibir el poder (*Sensing Power*), Prestidigitación
+(*Prestidigitation*), Profecía (*Prophecy*), Profesión (*Profession*),
+Resistencia a ilusiones (*Illusion Resistance*), Saber Radiante de Aura (*Bright
+Lore of Aura*) y Sincretismo (*Syncretism*).
+
+**Cambios respecto a la sacerdotisa estándar:**
+
+- **Aura mística (*Mystic Aura*) se retira de la lista.** Belleza Cautivadora es
+  su equivalente (mismo +1 a las tiradas de reacción para impresionar e
+  intimidar, mismo umbral de 12 o más para quedar embelesado), y el bonificador
+  es el mismo: volver a comprarla no aportaría nada. En su lugar entra una sola
+  competencia de clase, **Escuchar a escondidas (*Eavesdropping*)** (RR p. 110):
+  con ella la sacerdotisa escucha los ruidos como un ladrón de su nivel. El
+  Templo del Velo vive de lo que se murmura en antesalas y alcobas, y la escucha
+  le sirve en su oficio sin meterla en el combate: su lista no gana nada marcial
+  y sigue siendo una no combatiente.
+- **Imposición de manos (*Laying on Hands*) se conserva.** Al haber desaparecido
+  como poder de clase en favor de Provocar la Pasión, la competencia ya no es
+  redundante: es la única forma de recuperar la sanación por imposición de manos
+  (2 pg por nivel una vez al día), y puede comprarse más de una vez para ganar
+  usos adicionales.
+- **Seducción (*Seduction*) no figura en la lista de clase y no debe añadirse a
+  ella.** Es una competencia general (RR p. 117) que la sacerdotisa ya recibe
+  como poder de clase; si la compra por la vía general no gana nada —el +1 es el
+  mismo y no se apila consigo mismo—, así que debe cambiarla por otra competencia
+  general que sí le aporte algo nuevo (Disfraz, Idioma, Callejeo, Interpretar...).
+- **Diplomacia (*Diplomacy*)** es también general (RR p. 109) y no se apila con
+  Seducción. Con Belleza Cautivadora sí se apila, así que sigue siendo útil para
+  parlamentar con criaturas que no se sientan atraídas por ella; pero quien tenga
+  Seducción no debería contar con las dos a la vez.
+
 ## Los preceptos: el corazón narrativo
 
 La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
