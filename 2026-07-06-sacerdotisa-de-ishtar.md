@@ -40,10 +40,10 @@ que conservan el eco guerrero de Ishtar.
 El resultado es una clase variante que reemplaza los poderes de la *Priestess*
 estándar — *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al
 dominio de Ishtar: **Belleza Cautivadora**, **Seducción** y **Provocar la
-Pasión**, a los que se suma **Percibir intenciones** al cambiar el estilo de
-lucha a dos manos por un poder de clase; todo ello junto con preceptos que
-adaptan la lógica de las **nadītu** mesopotámicas, las **hieródulas** del mundo
-antiguo y la tradición de las cortesanas consagradas.
+Pasión**, a los que se suma **Imponer sumisión** (*Compel Submission*) al cambiar
+el estilo de lucha a dos manos por un poder de clase; todo ello junto con
+preceptos que adaptan la lógica de las **nadītu** mesopotámicas, las
+**hieródulas** del mundo antiguo y la tradición de las cortesanas consagradas.
 
 ## La clase en mecánicas
 
@@ -106,18 +106,18 @@ Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
 provocada, esta entra inmediatamente en frenesí. Es un poder de control social
 y posicionamiento táctico, no de golpear en primera línea.
 
-### Percibir intenciones (*Perceive Intentions*)
+### Imponer sumisión (*Compel Submission*)
 
 No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al cambiar el
 estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
-poder de clase (JJ p. 291 y p. 323), y es también el poder que el veildancer
-nobirano de Ianna recibe a 4º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
-las intenciones ajenas por mínimas variaciones del lenguaje corporal, la
-inflexión de la voz y la respuesta nerviosa: **siempre conoce el resultado exacto
-de la reacción** de las criaturas con las que interactúa (Hostil, Antipática,
-Neutral, Indiferente o Amistosa), aunque intenten mentir u ocultar su reacción.
-Las criaturas con **CAR superior a su VOL** son inmunes a este poder (y ella sabe
-que lo son).
+poder de clase (JJ p. 291). En el Manual de Jueces es un poder de la sacerdotisa
+de Nasga (JJ p. 313); aquí se apoya en Belleza Cautivadora, el equivalente de su
+aura glamurosa. **Una vez por hora**, la sacerdotisa puede lanzar *Word of
+Command* (como el conjuro divino de 1.er nivel, que ya figura en su repertorio)
+con un tiempo de lanzamiento de 1 asalto. Las criaturas *hechizadas*
+(*bewitched*) por Belleza Cautivadora o poderes afines sufren un penalizador de
+**−4 a la tirada de salvación** contra este efecto. La Palabra de Ishtar no es un
+grito de batalla, sino la orden serena de quien ya ha cautivado al oyente.
 
 ## La clase según el Manual
 
@@ -143,9 +143,9 @@ Los poderes de clase con los que se empieza a jugar son los tres descritos más
 arriba —Belleza Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y
 Provocar la Pasión (*Provoke the Passion*)—, que sustituyen a Consolación
 (*Consolation*), Diplomacia (*Diplomacy*) e Imposición de Manos (*Lay on Hands*),
-más Percibir intenciones (*Perceive Intentions*), descrito arriba, que no
-sustituye a ningún poder: la sacerdotisa lo obtiene al cambiar el estilo de lucha
-a dos manos (el del bastón en la sacerdotisa estándar). La magia divina (*Divine
+más Imponer sumisión (*Compel Submission*), descrito arriba, que no sustituye a
+ningún poder: la sacerdotisa lo obtiene al cambiar el estilo de lucha a dos manos
+(el del bastón en la sacerdotisa estándar). La magia divina (*Divine
 Magic*), la pureza del cuerpo (*Purity of the Body*) y la
 teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
 de su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas
@@ -174,8 +174,8 @@ dagas, porras y látigos. No tienen competencia con armadura.
 Tienen competencia con los estilos de lucha de arma única y arma a distancia
 (*missile weapon*), comunes a todas las clases, pero no con el estilo a dos
 manos, el de arma doble ni el de arma y escudo. El estilo a dos manos que la
-sacerdotisa estándar gasta en el bastón se ha intercambiado en su poder de clase
-Percibir intenciones (*Perceive Intentions*).
+sacerdotisa estándar gasta en el bastón se ha canjeado por su poder de clase
+Imponer sumisión (*Compel Submission*).
 
 **Progresión de combate:** Las sacerdotisas mejoran su tirada de ataque solo dos
 puntos cada seis niveles de experiencia: 10+ en los niveles 1–3, 9+ en 4–6, 8+ en
@@ -247,17 +247,19 @@ Wrath*, *Invulnerability to Evil* por *Avian Messenger* y *Sword of Fire* por
 en *Axioms* 11, se parte de sus diez conjuros (RR p. 190), se cambia *Phoenix
 Aura* por *Guise Other* y se añaden cinco de encanto, ilusión y adivinación
 (*Bewitch Monster*, *Clairvoyancy, Greater*, *Illusory Terrain*, *Slumber, Deep*,
-*Spectral Figment*). Sustituye al repertorio estándar de la *Priestess* para esta
-variante, si el Árbitro lo aprueba.
+*Spectral Figment*). Se evita *Dark Whisper* —conjuro de muerte que no encaja con
+una diosa legal— y su lugar lo ocupa *Cure Moderate Injury*, del repertorio
+estándar de la *Priestess*. Sustituye al repertorio estándar de la *Priestess*
+para esta variante, si el Árbitro lo aprueba.
 
 - **1.er nivel:** Allure, Angelic Choir, Cure Light Injury*, Delay Disease,
   Discern Evil*, Discern Gist, Discern Magic, Holy Circle*, Illumination*,
   Predict Weather, Purify Food and Water*, Remove Fear*, Salving Rest, Sanctuary,
   Word of Command.
-- **2º nivel:** Augury, Beguile Humanoid, Bewitch Beast, Dark Whisper, Discern
-  Bewitchment*, Energy Protection, Halt Humanoids, Holy Blessing*, Holy Chant,
-  Noiselessness, Righteous Wrath, Shimmer, Slumber, Speak with Beasts, Spiritual
-  Weapon.
+- **2º nivel:** Augury, Beguile Humanoid, Bewitch Beast, Cure Moderate Injury*,
+  Discern Bewitchment*, Energy Protection, Halt Humanoids, Holy Blessing*, Holy
+  Chant, Noiselessness, Righteous Wrath, Shimmer, Slumber, Speak with Beasts,
+  Spiritual Weapon.
 - **3.er nivel:** Avian Messenger, Clairaudiency, Clairvoyancy, Cure Disease*,
   Dispel Magic, Growth, Beast, Holy Circle, Sustained*, Holy Prayer,
   Illumination, Perpetual*, Phantasmal Figment, Remove Curse*, Rune of Warding,
@@ -358,7 +360,7 @@ dardo, red, porra, honda, bastón y látigo; JJ p. 290) y son todas del Manual
 1/6 st, 1 po, incapacitante: +2 a las maniobras de incapacitación) y látigo
 (1d2, 1/6 st, 5 po). Ninguna plantilla lleva bastón —la sacerdotisa de Ishtar no tiene
 competencia con él, y el estilo a dos manos de la *Priestess* se ha cambiado por
-Percibir intenciones—; como todas las armas pesan 1/6 st frente a la 1 st del
+Imponer sumisión—; como todas las armas pesan 1/6 st frente a la 1 st del
 bastón sustituido, las cargas son algo menores que en el Manual y se han
 recalculado con la tabla de equipo (RR pp. 126-130); el sobrante en monedas se ha
 ajustado por la diferencia de precio con el bastón. La Sanadora no lleva monedas, como en el
