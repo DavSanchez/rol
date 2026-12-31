@@ -106,7 +106,7 @@ y posicionamiento táctico, no de golpear en primera línea.
 
 ### Percibir intenciones (*Perceive Intentions*)
 
-No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al trocar el
+No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al cambiar el
 estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
 poder de clase (JJ p. 291 y p. 322), y es también el poder que el veildancer
 nobirano de Ianna recibe a 4º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
@@ -142,7 +142,7 @@ arriba —Belleza Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y
 Provocar la Pasión (*Provoke the Passion*)—, que sustituyen a Consolación
 (*Consolation*), Diplomacia (*Diplomacy*) e Imposición de Manos (*Lay on Hands*),
 más Percibir intenciones (*Perceive Intentions*), descrito arriba, que no
-sustituye a ningún poder: la sacerdotisa lo obtiene al trocar el estilo de lucha
+sustituye a ningún poder: la sacerdotisa lo obtiene al cambiar el estilo de lucha
 a dos manos (el del bastón en la sacerdotisa estándar). La magia divina (*Divine
 Magic*), la pureza del cuerpo (*Purity of the Body*) y la
 teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
