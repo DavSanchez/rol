@@ -128,9 +128,9 @@ y solo la obediencia directa —tratarla como a un autómata o darle órdenes co
 un sirviente— puede concederle una nueva salvación a criterio del Árbitro. Si
 estalla un combate entre la sacerdotisa y aliados del objetivo, este intenta
 primero desarmarlo verbalmente y luego lucha contra quien inició la violencia,
-con ataques no letales a ser posible. El conjuro ya figura en su repertorio de
-2º nivel; este poder le permite lanzarlo sin gastar espacio y contra objetivos ya
-cautivados por su aura.
+con ataques no letales a ser posible. El conjuro ya figura en el repertorio
+sugerido de 2º nivel; este poder le permite lanzarlo sin gastar espacio y con
+−4 a la salvación de los objetivos ya cautivados por su aura.
 
 **9º nivel — Cautivar la voluntad (*Bewitch Humanoid*).** Una vez al día, con un
 tiempo de lanzamiento de 1 asalto, la sacerdotisa puede lanzar *Bewitch
@@ -139,8 +139,8 @@ Humanoid* (RR p. 198) sobre un humanoide vivo de menos de 9 DG. Las criaturas ya
 también un penalizador de **−4 a la tirada de salvación** contra este efecto. Como
 en el conjuro original, si el objetivo o sus aliados están siendo amenazados o
 atacados por la sacerdotisa o sus aliados al lanzarlo, recibe un +5 a la
-salvación. El
-efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma indefinida
+salvación. El efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma
+indefinida
 hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
 vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 12,
 y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
@@ -166,17 +166,16 @@ enviadas desde sus templos al mundo por orden de las matriarcas. Muchas caen
 presa del mundo o de sus tentaciones, pero unas pocas ascienden en poder y
 amplían el alcance e influencia de su orden.
 
-Los poderes de clase con los que se empieza a jugar son los tres descritos más
-arriba —Belleza Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y
-Provocar la Pasión (*Provoke the Passion*)—, que sustituyen a Consolación
-(*Consolation*), Diplomacia (*Diplomacy*) e Imposición de Manos (*Lay on Hands*),
-más los poderes de nivel descritos arriba —Ganarse voluntades (*Beguile
-Humanoid*) a 5º y Cautivar la voluntad (*Bewitch Humanoid*) a 9º—, que no
-sustituyen a ningún poder: se obtienen al cambiar el estilo de lucha a dos manos
-(el del bastón en la sacerdotisa estándar) por dos poderes bloqueados hasta esos
-niveles (JJ pp. 306-307). La magia divina (*Divine
-Magic*), la pureza del cuerpo (*Purity of the Body*) y la
-teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
+Los poderes de clase iniciales son los tres descritos más arriba —Belleza
+Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y Provocar la Pasión
+(*Provoke the Passion*)—, que sustituyen a Consolación (*Consolation*), Diplomacia
+(*Diplomacy*) e Imposición de Manos (*Lay on Hands*). Más adelante desbloquea los
+dos poderes de nivel descritos arriba —Ganarse voluntades (*Beguile Humanoid*) a
+5º y Cautivar la voluntad (*Bewitch Humanoid*) a 9º—, que no sustituyen a ningún
+poder: se obtienen al cambiar el estilo de lucha a dos manos (el del bastón en la
+sacerdotisa estándar) por dos poderes bloqueados hasta esos niveles (JJ pp.
+306-307). La magia divina (*Divine Magic*), la pureza del cuerpo (*Purity of the
+Body*) y la teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
 de su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas
 las mágicas— y ha recibido instrucción religiosa en su templo, de modo que
 identifica automáticamente los símbolos, las firmas de conjuros, los atavíos y
@@ -191,7 +190,9 @@ la *Priestess* estándar: investigación mágica menor (*Minor Magical Research*
 mágica mayor (*Major Magical Research*) a 9º —crear armas, anillos y báculos
 mágicos— e investigación mágica suprema (*Supreme Magical Research*) a 11º
 —aprender y lanzar conjuros rituales divinos de 7º a 9º nivel y construir
-constructos mágicos— (RR pp. 65-66).
+constructos mágicos— (RR pp. 65-66). Además, por el trueque del estilo a dos
+manos, esta variante desbloquea Ganarse voluntades (*Beguile Humanoid*) a 5º
+nivel y Cautivar la voluntad (*Bewitch Humanoid*) a 9º (véase arriba).
 
 ### Características de combate
 
@@ -217,7 +218,7 @@ independientemente de su nivel.
 
 ### Progresión de nivel
 
-| Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros (1.er nivel) |
+| Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros |
 | ------: | ------------: | -------- | ---: | -------: | ----------: | -------: | ----------: | ------------: | ---------: |
 | 1 | 0 | Novicia | 1d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
 | 2 | 2.000 | Hija | 2d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
@@ -461,24 +462,24 @@ mesa permite que la clase tenga peso real más allá de una lista de bonificador
 
 ## La crisis de fe como drama jugable
 
-Quebrantar el precepto de pertenencia a Ishtar —por ejemplo, buscando un romance estable o
-una relación exclusiva antes del 7º nivel— tiene consecuencias directas en el
-juego:
+Quebrantar el cuarto precepto —el de pertenencia a Ishtar—, por ejemplo buscando
+un romance estable o una relación exclusiva antes del 7º nivel, tiene
+consecuencias directas en el juego:
 
 1. La sacerdotisa queda **desfavorecida** (*disfavored*) mientras dure la
    ruptura: sus conjuros divinos fallan con un 1–2 en 1d6 (RR p. 181), y el
    Árbitro puede agravar la situación si la ofensa es grave o continuada.
-2. La suma sacerdotisa de su templo puede imponerle una *Quest* (Geas) como
-   penitencia para reparar la ofensa.
+2. La suma sacerdotisa de su templo puede imponerle una *Quest* como penitencia
+   para reparar la ofensa.
 3. El conjuro *Atonement* (nivel 5) puede restaurarla si hay verdadero
    arrepentimiento.
 
 Es un conflicto de campaña con consecuencias mecánicas claras, no un castigo
 arbitrario.
 
-## La ilustración: Madre Aurëlyn
+## La ilustración: Aurëlyn, suma sacerdotisa
 
-![Madre Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
+![Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
 
 Las dos imágenes que acompañan este artículo muestran a **Aurëlyn**, la suma
 sacerdotisa de Ishtar en la campaña: la primera, como sacerdotisa del Velo en
