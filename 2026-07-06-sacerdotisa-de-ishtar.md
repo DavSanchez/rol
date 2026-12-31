@@ -400,12 +400,12 @@ en la campaña:
 
 | Precepto | Qué exige | Qué restringe |
 | ---------- | ----------- | --------------- |
-| **Tercer precepto** | Frecuencia semanal (o vigilia / compensación) | Obligación ritual y de hospitalidad |
-| **Quinto precepto** | Solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones exclusivas, hijos |
-| **Sexto precepto** | Gasto mensual ≥ 2x manutención por nivel | Avaricia o uso del encanto contra la fe |
+| **Tercer precepto** | Rito nocturno semanal (música, vino, unción y lecho) | Obligación ritual y de hospitalidad |
+| **Cuarto precepto** | Actividad sexual solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones románticas e hijos |
+| **Quinto precepto** | Gasto mensual ≥ 2x manutención por nivel | Avaricia y descuido del esplendor debido |
 
 De este modo, la jugadora puede emplear sus poderes tácticos sin trabas
-innecesarias, mientras que el gasto mensual, el canto del atardecer y la
+innecesarias, mientras que el gasto mensual, la oración del atardecer y la
 séptima noche anclan al personaje en el mundo y sus facciones. Una variante
 particular puede priorizar *Interpretar (cantar)* frente a la danza ritual
 habitual, adaptando el papel de la sacerdotisa como cantora sagrada sin alterar
