@@ -45,7 +45,7 @@ El resultado es una clase variante que reemplaza los poderes de la *Priestess* e
 poderes de nivel —**Ganarse voluntades** (*Beguile Humanoid*) a 5º y **Cautivar la voluntad**
 (*Bewitch Humanoid*) a 9º— obtenidos al cambiar el estilo de lucha a dos manos; todo ello
 junto con preceptos que se inspiran en las **nadītu** mesopotámicas y **hetairai** griegas,
-las **hieródulas** del mundo antiguo y las tradiciones que rodean la *hierogamia*.
+las **hieródulas** del mundo antiguo y las tradiciones que rodean la **hierogamia**.
 
 ## La Sacerdotisa de Ishtar
 
