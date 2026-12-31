@@ -376,7 +376,7 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
 - **Cuidado de animales (*Animal Husbandry*) se cambia por Diplomacia
   (*Diplomacy*).** Diplomacia es una competencia general (RR p. 109) que también
   figura en varias listas de clase del Manual; para mantener las 28 competencias
-  de la lista (42 − nivel máximo; JJ p. 298) sale Cuidado de animales, la menos
+  de la lista (42 − nivel máximo; JJ p. 298) sale Cuidado de animales, algo menos
   afín al Templo del Velo. Diplomacia da +1 a las tiradas de reacción al
   parlamentar y se apila con Belleza Cautivadora, pero no con Seducción ni
   Intimidación: cubre a las criaturas que no se sientan atraídas por ella.
