@@ -24,7 +24,10 @@
     "pasteImage.insertPattern": "![[${imageFilePath}]]",
     "search.exclude": {
         ".direnv": true
-    }
+    },
+    "nixEnvSelector.nixFile": "${workspaceFolder}/flake.nix",
+    "nixEnvSelector.useFlakes": true,
+    "nixEnvSelector.flakeShell": "default"
     // If use Git, these might be interesting:
     // "git.autofetch": true,
     // "git.postCommitCommand": "push"
