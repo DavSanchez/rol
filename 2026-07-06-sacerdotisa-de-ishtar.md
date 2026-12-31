@@ -24,27 +24,28 @@ tags:
 
 Cuando empecé a dirigir *ACKS II* en mi campaña de los Antiguos Imperios, uno de
 los primeros personajes que crearon mis jugadoras fue una
-[hojadanzante (Bladedancer)](http://autarch.com/) de Ishtar, una guerrera
-consagrada a la diosa mesopotámica del amor y la guerra. Pero pronto surgió la
-pregunta: ¿y si alguien quisiera interpretar una sacerdotisa *pura* de Ishtar —
-no una danzarina de espadas, sino una cortesana sagrada, una anfitriona ritual y
-una cantora consagrada al esplendor y al deseo?
+[hojadanzante o bailarina de espadas (Bladedancer)](http://autarch.com/) de Ishtar, una guerrera
+consagrada a la diosa mesopotámica del amor y la guerra. Reutilizando mucho de la
+deidad Ianna de la ambientación por defecto de ACKS, el Imperio de Aura. Siendo
+que Ishtar/Ianna es una diosa dual, de amor y guerra, y que suplementos como
+*AX3 Capital of the Borderlands* listan sacerdotisas de Ianna como parte del culto,
+surgió la pregunta: si las *Bladedancer* encarnan el aspecto de la guerra,
+¿cómo serían las sacerdotisas que encarnan el aspecto del amor?
 
-La clase *Priestess* estándar de ACKS II está pensada para deidades de paz,
+La clase *sacerdotisa (Priestess)* estándar de ACKS II está pensada para deidades de paz,
 curación y virtud cívica, con preceptos de castidad, pacifismo y servicio
 hospitalario. No encajaba con Ishtar. Al adaptar la clase, dejé el grueso del
 aspecto bélico en manos de la *Bladedancer* y centré la sacerdotisa en el amor,
 la hospitalidad sagrada y la seducción, con un repertorio y unas competencias
 que conservan el eco guerrero de Ishtar.
 
-El resultado es una clase variante que reemplaza los poderes de la *Priestess*
-estándar — *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al
-dominio de Ishtar: **Belleza Cautivadora**, **Seducción** y **Provocar la
-Pasión**, a los que se suman dos poderes de nivel —**Ganarse voluntades**
-(*Beguile Humanoid*) a 5º y **Cautivar la voluntad** (*Bewitch Humanoid*) a 9º—
-obtenidos al cambiar el estilo de lucha a dos manos; todo ello junto con
-preceptos que adaptan la lógica de las **nadītu** mesopotámicas, las
-**hieródulas** del mundo antiguo y la tradición de las cortesanas consagradas.
+El resultado es una clase variante que reemplaza los poderes de la *Priestess* estándar
+— *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al dominio de Ishtar:
+**Belleza Cautivadora**, **Seducción** y **Provocar la Pasión**, a los que se suman dos
+poderes de nivel —**Ganarse voluntades** (*Beguile Humanoid*) a 5º y **Cautivar la voluntad**
+(*Bewitch Humanoid*) a 9º— obtenidos al cambiar el estilo de lucha a dos manos; todo ello
+junto con preceptos que se inspiran en las **nadītu** mesopotámicas y **hetairai** griegas,
+las **hieródulas** del mundo antiguo y las tradiciones que rodean la *hierogamia*.
 
 ## La clase en mecánicas
 
@@ -74,14 +75,14 @@ como poder de clase.
 
 ### Seducción (*Seduction*)
 
-Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o una
-seductora experimentada. Recibe un **+1 a las tiradas de reacción** al
-interactuar con criaturas potencialmente atraídas por ella. Este bonificador se
-apila con *Belleza Cautivadora*, pero no con *Diplomacia* ni *Intimidación*.
+Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o se ha entrenado
+para serlo. Recibe un **+1 a las tiradas de reacción** al interactuar con criaturas
+potencialmente atraídas por ella. Este bonificador se apila con *Belleza Cautivadora*,
+pero no con *Diplomacia* ni *Intimidación*.
 
 ### Provocar la Pasión (*Provoke the Passion*)
 
-Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones, cantos o
+Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones y
 coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
 de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
 
@@ -104,7 +105,7 @@ de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
 | **Amistosa** | Queda prendada, ayudando a la sacerdotisa como si estuviera *hechizada* durante la duración del efecto |
 
 Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
-provocada, esta entra inmediatamente en frenesí. Es un poder de control social
+provocada, esta se enfurece inmediatamente. Es un poder de control social
 y posicionamiento táctico, no de golpear en primera línea.
 
 ### Ganarse voluntades (*Beguile Humanoid*) y Cautivar la voluntad (*Bewitch Humanoid*)
@@ -115,8 +116,8 @@ poderes de clase bloqueados hasta niveles superiores (1 poder inicial → 1 pode
 5º nivel y 1 poder a 9º; JJ pp. 306-307).
 
 **5º nivel — Ganarse voluntades (*Beguile Humanoid*).** Una vez al día, como
-aptitud mágica (*spell-like ability*), la sacerdotisa puede lanzar *Beguile
-Humanoid* (RR p. 197) sobre un humanoide vivo de menos de 5 DG. Las criaturas ya
+aptitud mágica (*spell-like ability*), la sacerdotisa puede lanzar *Beguile Humanoid*
+(RR p. 197) sobre un humanoide vivo de menos de 5 DG. Las criaturas ya
 *hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
 un penalizador de **−4 a la tirada de salvación** contra este efecto. Si el
 objetivo o sus aliados están siendo amenazados o atacados por la sacerdotisa o
@@ -140,8 +141,7 @@ también un penalizador de **−4 a la tirada de salvación** contra este efecto
 en el conjuro original, si el objetivo o sus aliados están siendo amenazados o
 atacados por la sacerdotisa o sus aliados al lanzarlo, recibe un +5 a la
 salvación. El efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma
-indefinida
-hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
+indefinida hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
 vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 12,
 y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
 sobre un alma el vínculo que su aura solo sostiene mientras está presente.
@@ -268,13 +268,13 @@ de la *Priestess* (RR p. 191). Parte de la lista del veildancer nobirano de Iann
 *Light* → *Illumination*, *Protection from Evil* → *Holy Circle*, *Hold Person* →
 *Halt Humanoids*, *Sleep* → *Slumber*, *Cure Wounds* → *Cure Injury*, *Glyph of
 Warding* → *Rune of Warding*, *Commune* → *Communion*, *Insect Plague* → *Summon
-Insect Plague*; *Dispel Magic* y *Holy Circle, Sustained* pasan a 3.er nivel, y
-*Dispel Evil* y *Quest* a 6.º) y completada con conjuros divinos del Manual del
+Insect Plague*; *Dispel Magic* y *Holy Circle, Sustained* pasan a 3º nivel, y
+*Dispel Evil* y *Quest* a 6º) y completada con conjuros divinos del Manual del
 mismo espíritu (encanto, ilusión, gracia y sigilo). Para no empujar a la
 sacerdotisa a un papel de combatiente se evitan los conjuros de combate con
 alcance personal de las listas de origen: *Swift Sword* se cambia por *Righteous
 Wrath*, *Invulnerability to Evil* por *Avian Messenger* y *Sword of Fire* por
-*Scry* (lista del veildancer); y en el 6.º nivel del hojadanzante, que no existía
+*Scry* (lista del veildancer); y en el 6º nivel del hojadanzante, que no existía
 en *Axioms* 11, se parte de sus diez conjuros (RR p. 190), se cambia *Phoenix
 Aura* por *Guise Other* y se añaden cinco de encanto, ilusión y adivinación
 (*Bewitch Monster*; *Clairvoyancy, Greater*; *Illusory Terrain*; *Slumber, Deep*;
@@ -283,7 +283,7 @@ una diosa legal— y su lugar lo ocupa *Cure Moderate Injury*, del repertorio
 estándar de la *Priestess*. Sustituye al repertorio estándar de la *Priestess*
 para esta variante, si el Árbitro lo aprueba.
 
-- **1.er nivel:** Allure; Angelic Choir; Cure Light Injury*; Delay Disease;
+- **1º nivel:** Allure; Angelic Choir; Cure Light Injury*; Delay Disease;
   Discern Evil*; Discern Gist; Discern Magic; Holy Circle*; Illumination*;
   Predict Weather; Purify Food and Water*; Remove Fear*; Salving Rest;
   Sanctuary; Word of Command.
@@ -291,7 +291,7 @@ para esta variante, si el Árbitro lo aprueba.
   Cure Moderate Injury*; Discern Bewitchment*; Energy Protection;
   Halt Humanoids; Holy Blessing*; Holy Chant; Noiselessness; Righteous Wrath;
   Shimmer; Slumber; Speak with Beasts; Spiritual Weapon.
-- **3.er nivel:** Avian Messenger; Clairaudiency; Clairvoyancy; Cure Disease*;
+- **3º nivel:** Avian Messenger; Clairaudiency; Clairvoyancy; Cure Disease*;
   Dispel Magic; Growth, Beast; Holy Circle, Sustained*; Holy Prayer;
   Illumination, Perpetual*; Phantasmal Figment; Remove Curse*;
   Rune of Warding; Speak with Dead; Striking; Winged Flight.
@@ -311,7 +311,7 @@ para esta variante, si el Árbitro lo aprueba.
 
 ### Competencias de clase
 
-**Progresión de competencias:** A 1.er nivel, la sacerdotisa elige una competencia
+**Progresión de competencias:** A 1º nivel, la sacerdotisa elige una competencia
 de clase de su lista y una competencia general de la lista general. Elige una
 competencia de clase adicional a 4º, 8º y 12º nivel, y una competencia general
 adicional a 5º, 9º y 13º nivel.
@@ -323,7 +323,7 @@ Curación (*Healing*), Cuidado de animales (*Animal Husbandry*), Diletantismo
 arcano (*Arcane Dabbling*), Entrenamiento con armaduras (*Armor Training*),
 Erudición (*Loremastery*), Familiar (*Familiar*), Imposición de manos (*Laying on
 Hands*), Ingeniería mágica (*Magical Engineering*), Interpretar (*Performance*),
-Lanzamiento de batalla (*Battle Magic*), Lanzamiento imperturbable (*Unflappable
+Magia de batalla (*Battle Magic*), Lanzamiento imperturbable (*Unflappable
 Casting*), Magia silenciosa (*Quiet Magic*), Maestría en encantamientos e
 ilusiones (*Mastery of Enchantments & Illusions*), Música mágica (*Magical
 Music*), Naturalismo (*Naturalism*), Percibir el mal (*Sensing Evil*), Percibir
@@ -338,19 +338,19 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
   su equivalente (mismo +1 a las tiradas de reacción para impresionar e
   intimidar, mismo umbral de 12 o más para quedar embelesado), y el bonificador
   es el mismo: volver a comprarla no aportaría nada. En su lugar entra una sola
-  competencia de clase, **Lanzamiento de batalla (*Battle Magic*)** (RR p. 107):
+  competencia de clase, **Magia de batalla (*Battle Magic*)** (RR p. 107):
   +1 a la iniciativa cuando lanza conjuros, y sus conjuros que exigen tirada de
   ataque usan la progresión del guerrero. Con el repertorio sugerido más abajo
   (*Spiritual Weapon*, *Dispel Magic*, *Remove Curse*) no es una competencia
   muerta, encaja con la faceta guerrera de Ishtar y con el aire de hojadanzante
-  del Templo del Velo, y no altera el chasis no combatiente de la clase (d4, sin
-  armadura, sin cleave ni bonificador de daño).
+  del Templo de la Espada y el Velo, y no altera el chasis no combatiente de la clase
+  (d4, sin armadura, sin encadenar golpes ni bonificador de daño).
 - **Imposición de manos (*Laying on Hands*) se conserva.** Al haber desaparecido
   como poder de clase en favor de Provocar la Pasión, la competencia ya no es
   redundante: es la única forma de recuperar la sanación por imposición de manos
   (2 pg por nivel una vez al día), y puede comprarse más de una vez para ganar
   usos adicionales.
-- **Seducción (*Seduction*) no figura en la lista de clase y no debe añadirse a
+- **Seducción (*Seduction*)** no figura en la lista de clase y no debe añadirse a
   ella.** Es una competencia general (RR p. 117) que la sacerdotisa ya recibe
   como poder de clase; si la compra por la vía general no gana nada —el +1 es el
   mismo y no se apila consigo mismo—, así que debe cambiarla por otra competencia
@@ -369,7 +369,7 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
 | 7–8 | Cantora (*Chantress*) | Música mágica (*Magical Music*), Interpretar: canto (*Performance (singing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, tocado de sacerdotisa (20 po), quitón escarlata, fajín dorado, velo escarlata, botas altas, mochila, odre, 2 semanas de raciones de hierro, 17 po (carga 2 4/6 st) |
 | 9–10 | Consejera (*Canoness*) | Contemplación (*Contemplation*), Teología 2 (*Theology 2*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), quitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, frasco de agua bendita, odre, 1 semana de raciones de hierro, 15 po (carga 1 5/6 st) |
 | 11–12 | Sanadora (*Medician*) | Imposición de manos (*Laying on Hands*), Curación (*Healing*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, quitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, 2 lb de leña amarga (*bitterwood*), 2 lb de cardo bendito (*blessed thistle*), 2 lb de consuelda (*comfrey*), 2 de cola de caballo (*horsetail*), odre, 1 semana de raciones de hierro (carga 3 st) |
-| 13–14 | Cortesana del Velo (*Beatific*) | Lanzamiento de batalla (*Battle Magic*), Interpretar: danza (*Performance (dancing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), látigo, tocado de sacerdotisa (20 po), quitón escarlata, fajín de seda dorado y velo, botas altas, mochila, frasco de agua bendita, odre, 2 semanas de raciones de hierro, 24 po (carga 2 5/6 st) |
+| 13–14 | Cortesana del Velo (*Beatific*) | Magia de batalla (*Battle Magic*), Interpretar: danza (*Performance (dancing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), látigo, tocado de sacerdotisa (20 po), quitón escarlata, fajín de seda dorado y velo, botas altas, mochila, frasco de agua bendita, odre, 2 semanas de raciones de hierro, 24 po (carga 2 5/6 st) |
 | 15–16 | Misionera (*Missionary*) | Maestría en encantamientos e ilusiones (*Mastery of Enchantments & Illusions*), Idioma (*Language*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), quitón de seda escarlata, fajín de seda escarlata, velo escarlata, botas altas, mochila, frasco de agua bendita, libro sagrado (*Los Himnos del Lucero Vespertino*), odre, 1 semana de raciones de hierro, 12 po (carga 2 2/6 st) |
 | 17–18 | Portadora del Lucero (*Lightbringer*) | Bendición divina (*Divine Blessing*), Liderazgo (*Leadership*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, quitón de seda escarlata, fajín de seda dorado, velo escarlata, botas altas, caballo ligero de montar, equipo y silla de montar, 2 alforjas de cuero, odre, 1 semana de raciones de hierro, 2 po (carga 3/6 st con las alforjas y las raciones en el caballo) |
 
@@ -403,7 +403,7 @@ escarlata, como el ajuar de aseo (kohl, aceites), se cuentan como vestidura
 puesta, igual que el tocado, y no suman carga; el modelo de quitón y velo
 escarlata viene también del veildancer (*Axioms* 11, p. 6). La Cortesana del Velo
 sustituye a la Beatífica: como Belleza Cautivadora y Seducción ya conceden Aura
-mística y Seducción, la plantilla reparte esas selecciones en Lanzamiento de
+mística y Seducción, la plantilla reparte esas selecciones en Magia de
 batalla (clase) e Interpretar: danza (general), que sí le aportan algo y la
 acercan al veildancer, cuya plantilla *Temple Veildancer* usa *Swashbuckling* e
 Interpretar: danza (*Axioms* 11, p. 6); su látigo es el mismo que lleva la
@@ -418,8 +418,8 @@ La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
 de Ishtar no vive enclaustrada en un templo, pero lleva consigo las obligaciones
 y restricciones de su orden:
 
-- La sacerdotisa debe vestir siempre las túnicas, velos o fajines escarlata de
-  Ishtar —junto con kohl y aceites perfumados— cuando esté en público.
+- La sacerdotisa debe vestir siempre las túnicas, velos o fajines color escarlata
+  o azafrán de Ishtar —junto con kohl y aceites perfumados— cuando esté en público.
 - La sacerdotisa debe ofrecer oraciones a Ishtar al anochecer. Realizar las
   oraciones es una actividad dedicada de una hora (6 turnos).
 - Cada séptima noche, la sacerdotisa debe encarnar la hospitalidad sagrada de
@@ -452,47 +452,13 @@ Antigüedad para dar cuerpo a la institución religiosa dentro del juego.
 | Modelo | Cultura | Paralelo |
 | -------- | --------- | ---------- |
 | **Nadītu** | Mesopotamia (Código de Hammurabi, ca. 1750 a.C.) | Mujeres consagradas a una deidad. Prohibición de tener hijos y reglas estrictas sobre patrimonio y autonomía bajo supervisión institucional. |
-| **Devadasī** | India medieval (siglos VI-XVII) | "Siervas de la deidad", vinculadas ritualmente al templo y a las artes escénicas o musicales, con ingresos ligados al culto. |
-| **Hieródulas de Comana** | Anatolia (Reino del Ponto, s. I a.C.) | Personal de culto vinculado a un gran santuario urbano con fuerte peso económico y ritual, descrito por Estrabón. |
 | **Templo de Afrodita en Corinto** | Grecia clásica (s. V a.C.) | Gran número de *hierodoulai* y cortesanas asociadas a la vida portuaria y al prestigio del santuario según las fuentes clásicas. |
 
 En las fuentes antiguas, estas figuras combinaban prestigio ritual, capacidad
 económica y sujeción a normas estrictas del templo. Llevar esa tensión a la
 mesa permite que la clase tenga peso real más allá de una lista de bonificadores.
 
-## La crisis de fe como drama jugable
-
-Quebrantar el cuarto precepto —el de pertenencia a Ishtar—, por ejemplo buscando
-un romance estable o una relación exclusiva antes del 7º nivel, tiene
-consecuencias directas en el juego:
-
-1. La sacerdotisa queda **desfavorecida** (*disfavored*) mientras dure la
-   ruptura: sus conjuros divinos fallan con un 1–2 en 1d6 (RR p. 181), y el
-   Árbitro puede agravar la situación si la ofensa es grave o continuada.
-2. La suma sacerdotisa de su templo puede imponerle una *Quest* como penitencia
-   para reparar la ofensa.
-3. El conjuro *Atonement* (nivel 5) puede restaurarla si hay verdadero
-   arrepentimiento.
-
-Es un conflicto de campaña con consecuencias mecánicas claras, no un castigo
-arbitrario.
-
-## La ilustración: Aurëlyn, suma sacerdotisa
-
 ![Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
-
-Las dos imágenes que acompañan este artículo muestran a **Aurëlyn**, la suma
-sacerdotisa de Ishtar en la campaña: la primera, como sacerdotisa del Velo en
-sus primeros grados; la segunda, ya como suma sacerdotisa, con el ajuar de su
-cargo. Aurëlyn es una mujer menuda de 32 años, de cabello largo y castaño,
-cintura estrecha y una sonrisa que los patricios de Cimbar describían como
-"peligrosa". Se formó como cortesana sagrada en la capital de Chessenta, donde
-su presencia y su dominio de las artes de corte le dieron influencia entre la
-élite.
-
-Sus ropajes de lino y seda escarlata, el velo carmesí, las joyas de oro y la
-estrella de Ishtar —más sobrios en la primera imagen y más suntuosos en la
-segunda— resumen visualmente el tono de la clase en partida.
 
 ## Notas de diseño
 
