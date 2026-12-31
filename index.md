@@ -10,6 +10,6 @@ Artículos sobre juegos de rol, reseñas, clases variantes y recursos.
 
 ## Artículos
 
-```query
+```query {.timeline}
 path:20*
 ```
