@@ -6,8 +6,6 @@ feed:
   title: Rol
 ---
 
-# Rol
-
 Artículos sobre juegos de rol, reseñas, clases variantes y recursos.
 
 ## Artículos
