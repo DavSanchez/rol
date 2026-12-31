@@ -20,7 +20,7 @@ tags:
 
 <!-- LTeX: language=es -->
 
-![Madre Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
+![Aurëlyn, sacerdotisa del Velo](./img/Aurëlyn_2.png)
 
 Cuando empecé a dirigir *ACKS II* en mi campaña de los Antiguos Imperios, uno de
 los primeros personajes que crearon mis jugadoras fue una
@@ -429,10 +429,12 @@ arbitrario.
 
 ## La ilustración: Madre Aurëlyn
 
-![Aurëlyn, Madre Superiora del Velo](./img/Aurëlyn_2.png)
+![Madre Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
 
-Las imágenes que acompañan este artículo representan a **Madre Aurëlyn**, la suma
-sacerdotisa de Ishtar en la campaña. Aurëlyn es una mujer menuda de 32 años, de
+Las dos imágenes que acompañan este artículo muestran a **Aurëlyn**, la suma
+sacerdotisa de Ishtar en la campaña: la primera, como sacerdotisa del Velo en
+sus primeros grados; la segunda, ya como Madre, con el ajuar de su cargo. Aurëlyn
+es una mujer menuda de 32 años, de
 cabello largo y castaño, cintura estrecha y una sonrisa que los patricios de
 Cimbar describían como "peligrosa". Se formó como cortesana sagrada en la
 capital de Chessenta, donde su presencia y su dominio de las artes de corte le
