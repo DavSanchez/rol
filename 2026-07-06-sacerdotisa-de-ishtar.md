@@ -26,7 +26,7 @@ Cuando empecé a dirigir *ACKS II* en mi campaña de los Antiguos Imperios, uno 
 los primeros personajes que crearon mis jugadoras fue una
 [hojadanzante o bailarina de espadas (Bladedancer)](http://autarch.com/) de Ishtar, una guerrera
 consagrada a la diosa mesopotámica del amor y la guerra. Reutilizando mucho de la
-deidad Ianna de la ambientación por defecto de ACKS, el Imperio de Aura. Siendo
+deidad Ianna de la ambientación por defecto de ACKS, el Imperio de Aura, y siendo
 que Ishtar/Ianna es una diosa dual, de amor y guerra, y que suplementos como
 *AX3 Capital of the Borderlands* listan sacerdotisas de Ianna como parte del culto,
 surgió la pregunta: si las *Bladedancer* encarnan el aspecto de la guerra,
@@ -73,8 +73,8 @@ controlar el ritmo de un encuentro y canalizar el favor de la diosa.
 
 ### Características de combate
 
-Como sanadoras y misioneras de su diosa, las sacerdotisas reciben escaso
-entrenamiento de combate.
+Como cortesanas sagradas y consejeras de su diosa, las sacerdotisas reciben
+escaso entrenamiento de combate.
 
 **Competencias de combate:** Las sacerdotisas tienen competencia con dardos,
 dagas, porras y látigos. No tienen competencia con armadura.
@@ -160,29 +160,29 @@ una diosa legal— y su lugar lo ocupa *Cure Moderate Injury*, del repertorio
 estándar de la *Priestess*. Sustituye al repertorio estándar de la *Priestess*
 para esta variante, si el Árbitro lo aprueba.
 
-- **1º nivel:** Allure; Angelic Choir; Cure Light Injury*; Delay Disease;
-  Discern Evil*; Discern Gist; Discern Magic; Holy Circle*; Illumination*;
-  Predict Weather; Purify Food and Water*; Remove Fear*; Salving Rest;
+- **1º nivel:** Allure; Angelic Choir; Cure Light Injury\*; Delay Disease;
+  Discern Evil\*; Discern Gist; Discern Magic; Holy Circle\*; Illumination\*;
+  Predict Weather; Purify Food and Water\*; Remove Fear\*; Salving Rest;
   Sanctuary; Word of Command.
 - **2º nivel:** Augury; Beguile Humanoid; Bewitch Beast;
-  Cure Moderate Injury*; Discern Bewitchment*; Energy Protection;
-  Halt Humanoids; Holy Blessing*; Holy Chant; Noiselessness; Righteous Wrath;
+  Cure Moderate Injury\*; Discern Bewitchment\*; Energy Protection;
+  Halt Humanoids; Holy Blessing\*; Holy Chant; Noiselessness; Righteous Wrath;
   Shimmer; Slumber; Speak with Beasts; Spiritual Weapon.
-- **3º nivel:** Avian Messenger; Clairaudiency; Clairvoyancy; Cure Disease*;
-  Dispel Magic; Growth, Beast; Holy Circle, Sustained*; Holy Prayer;
-  Illumination, Perpetual*; Phantasmal Figment; Remove Curse*;
+- **3º nivel:** Avian Messenger; Clairaudiency; Clairvoyancy; Cure Disease\*;
+  Dispel Magic; Growth, Beast; Holy Circle, Sustained\*; Holy Prayer;
+  Illumination, Perpetual\*; Phantasmal Figment; Remove Curse\*;
   Rune of Warding; Speak with Dead; Striking; Winged Flight.
-- **4º nivel:** Create Water; Cure Serious Injury*; Death Ward; Divination;
+- **4º nivel:** Create Water; Cure Serious Injury\*; Death Ward; Divination;
   Energy Invulnerability; Inaudibility; Indiscernibility; Invisibility;
-  Inspire Awe*; Neutralize Poison*; Skinchange; Smite Undead*;
-  Speak with Plants; Spellward Other; Tongues*.
+  Inspire Awe\*; Neutralize Poison\*; Skinchange; Smite Undead\*;
+  Speak with Plants; Spellward Other; Tongues\*.
 - **5º nivel:** Atonement; Communion; Cone of Fear; Create Food;
   Dominate Monster; Fate; Fiery Pillar; Forgetfulness; Guise Self;
-  Restore Life and Limb*; Scry; Strength of Mind*; Summon Insect Plague;
+  Restore Life and Limb\*; Scry; Strength of Mind\*; Summon Insect Plague;
   True Seeing; Vigor.
 - **6º nivel:** Banner of Invincibility; Barrier of Blades;
   Bath of the Goddess; Bewitch Monster; Blast Ward, Greater;
-  Clairvoyancy, Greater; Dispel Evil*; Guise Other; Hidden Host;
+  Clairvoyancy, Greater; Dispel Evil\*; Guise Other; Hidden Host;
   Illusory Terrain; Prophetic Dream; Quest; Slumber, Deep; Spectral Figment;
   Summon Winged Herald.
 
@@ -195,7 +195,7 @@ Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y Provocar la Pasión
 
 #### Belleza Cautivadora (*Alluring Beauty*)
 
-Reemplaza a *Consolation*. La sacerdotisa proyecta un aura glamurosa que
+Reemplaza a Consolación (*Consolation*). La sacerdotisa proyecta un aura glamurosa que
 asombra, deslumbra y seduce a quienes están en su presencia. Obtiene un
 bonificador de **+1 a las tiradas de reacción** para impresionar e intimidar a
 quienes encuentra. Si este bonificador da como resultado un total de **12 o
@@ -205,14 +205,14 @@ como poder de clase.
 
 #### Seducción (*Seduction*)
 
-Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o se ha entrenado
+Reemplaza a Diplomacia (*Diplomacy*). La sacerdotisa es naturalmente seductora o se ha entrenado
 para serlo. Recibe un **+1 a las tiradas de reacción** al interactuar con criaturas
 potencialmente atraídas por ella. Este bonificador se apila con *Belleza Cautivadora*,
 pero no con *Diplomacia* ni *Intimidación*.
 
 #### Provocar la Pasión (*Provoke the Passion*)
 
-Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones y
+Reemplaza a Imposición de Manos (*Lay on Hands*). Mediante insinuaciones, provocaciones y
 coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
 de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
 
@@ -309,8 +309,8 @@ Curación (*Healing*), Cuidado de animales (*Animal Husbandry*), Diletantismo
 arcano (*Arcane Dabbling*), Entrenamiento con armaduras (*Armor Training*),
 Erudición (*Loremastery*), Familiar (*Familiar*), Imposición de manos (*Laying on
 Hands*), Ingeniería mágica (*Magical Engineering*), Interpretar (*Performance*),
-Magia de batalla (*Battle Magic*), Lanzamiento imperturbable (*Unflappable
-Casting*), Magia silenciosa (*Quiet Magic*), Maestría en encantamientos e
+Lanzamiento imperturbable (*Unflappable Casting*), Magia de batalla
+(*Battle Magic*), Magia silenciosa (*Quiet Magic*), Maestría en encantamientos e
 ilusiones (*Mastery of Enchantments & Illusions*), Música mágica (*Magical
 Music*), Naturalismo (*Naturalism*), Percibir el mal (*Sensing Evil*), Percibir
 el poder (*Sensing Power*), Prestidigitación (*Prestidigitation*), Profecía
@@ -336,7 +336,7 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
   redundante: es la única forma de recuperar la sanación por imposición de manos
   (2 pg por nivel una vez al día), y puede comprarse más de una vez para ganar
   usos adicionales.
-- **Seducción (*Seduction*)** no figura en la lista de clase y no debe añadirse a
+- **Seducción (*Seduction*) no figura en la lista de clase y no debe añadirse a
   ella.** Es una competencia general (RR p. 117) que la sacerdotisa ya recibe
   como poder de clase; si la compra por la vía general no gana nada —el +1 es el
   mismo y no se apila consigo mismo—, así que debe cambiarla por otra competencia
