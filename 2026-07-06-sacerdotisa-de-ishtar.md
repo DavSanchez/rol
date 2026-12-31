@@ -197,7 +197,7 @@ independientemente de su nivel.
 
 La progresión de experiencia, títulos y conjuros es la de la *Priestess*
 estándar; el rango de Madre (7º nivel) coincide con el horizonte que fija el
-precepto de Desposada con la Diosa.
+precepto de pertenencia a Ishtar.
 
 ### Conjuros por nivel
 
@@ -320,76 +320,42 @@ competencia es la única forma de sanar por imposición de manos.
 
 La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
 de Ishtar no vive enclaustrada en un templo, pero lleva consigo las obligaciones
-y restricciones de su orden, con especial énfasis en el canto ritual, el
-esplendor y la hospitalidad sagrada.
+y restricciones de su orden:
 
-### 1. Esplendor Carmesí
+- La sacerdotisa debe vestir siempre las túnicas, velos o fajines escarlata de
+  Ishtar —junto con kohl y aceites perfumados— cuando esté en público.
+- La sacerdotisa debe dedicar una hora (6 turnos) al anochecer, a la salida de
+  Venus, a quemar incienso, verter libaciones de vino y entonar himnos sagrados
+  (*Interpretar: cantar*).
+- Cada séptima noche, la sacerdotisa debe presidir la hospitalidad sagrada de
+  Ishtar —cantar, servir vino, ungir a un suplicante y compartir su lecho como
+  bendición viviente de la gracia de la diosa— o, si está lejos de un templo o
+  posada, guardar una vigilia nocturna completa de canto y oración y compensar a
+  su regreso las semanas perdidas.
+- La sacerdotisa no debe dar muerte a un humano o semihumano indefenso, rendido
+  o bajo los efectos de *Belleza Cautivadora* o *Provocar la Pasión* —salvo que
+  se trate de una abominación—, ni emplear su magia o su encanto para quebrantar
+  la ley sagrada de la hospitalidad o los juramentos pronunciados en el lecho.
+- Hasta alcanzar el rango de Madre (7º nivel), la sacerdotisa pertenece a Ishtar:
+  solo puede tener actividad sexual cuando esta genere beneficio directo para el
+  culto o un templo de Ishtar, y no puede casarse, mantener una relación
+  romántica exclusiva ni tener hijos.
+- La sacerdotisa debe adornarse con sedas finas, perfumes, cosméticos y joyas de
+  oro o lapislázuli, ofrecer libaciones y hospitalidad a viajeros y patrones
+  dignos, y gastar al menos el doble de los gastos de manutención mensuales
+  normales para su nivel —financiado con los diezmos del templo y los obsequios
+  de sus admiradores—; no puede usar su magia ni sus encantos para promover el
+  caos o a los enemigos de Ishtar, y todo beneficio material obtenido por
+  seducción debe destinarse al templo o a promover la fe.
 
-La sacerdotisa debe vestir siempre las túnicas, velos o fajines escarlata de
-Ishtar —junto con kohl y aceites perfumados— cuando esté en público. Si las
-circunstancias hacen que extraños la vean desaliñada, sucia o despojada de sus
-adornos sagrados, pierde el uso de *Belleza Cautivadora*, *Seducción* y
-*Provocar la Pasión* hasta que se haya bañado, ungido y restaurado su
-apariencia; además, debe hacer una ofrenda de purificación de vino e incienso
-por valor de al menos **5 po** en el siguiente santuario, casa de baños o hogar
-de taberna que visite (de lo contrario, se considera que ha quebrantado sus
-preceptos).
-
-### 2. Himno al Lucero Vespertino
-
-Al anochecer (con la salida de Venus/Ishtar), la sacerdotisa debe dedicar **1
-hora (6 turnos)** a quemar incienso, verter libaciones de vino y entonar himnos
-sagrados (*Interpretar: cantar*).
-
-### 3. El Rito de la Séptima Noche
-
-Cada séptima noche, la sacerdotisa debe presidir la hospitalidad sagrada:
-cantando, sirviendo vino, ungiendo a un suplicante y compartiendo su lecho como
-bendición viviente de la gracia de Ishtar. Si no hay templo o no es posible
-realizar el rito en una posada o sala privada (por ejemplo, en tierras salvajes
-o en una mazmorra), el deber se pospone o se sustituye por una vigilia
-nocturna completa de canto y oración bajo las estrellas. Al regresar a la
-civilización, debe compensar las semanas acumuladas con servicio extra o una
-donación de **200 mo por semana** perdida, y nunca puede rechazar a un
-suplicante sincero que ofrezca un diezmo adecuado al templo en la séptima noche,
-salvo que sea enemigo de la fe.
-
-Usar *Belleza Cautivadora*, *Seducción* o *Provocar la Pasión* durante la
-aventura no sustituye este rito; son herramientas de presencia y control
-táctico, no el oficio ritual de la séptima noche.
-
-### 4. Santidad de la Belleza y la Pasión
-
-La sacerdotisa no es pacifista, pero nunca debe dar muerte a un humano o
-semihumano indefenso, rendido o que se encuentre bajo los efectos de *Belleza
-Cautivadora* o *Provocar la Pasión*, salvo que se trate de una abominación.
-Tampoco puede emplear su magia o su encanto para quebrantar la ley sagrada de la
-hospitalidad o los juramentos pronunciados en el lecho.
-
-### 5. Desposada con la Diosa
-
-Hasta alcanzar el rango de Madre (7º nivel), la sacerdotisa
-pertenece a Ishtar. Solo puede tener actividad sexual cuando esta genere
-beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
-
-- **Casarse.** Está desposada con Ishtar.
-- **Mantener una relación romántica exclusiva.** El vínculo exclusivo divide la
-  devoción debida a la diosa.
-- **Tener hijos.** Debe recurrir a infusiones herbales o purificación divina para
-  permanecer estéril hasta alcanzar el rango de Madre (7º nivel);
-  si concibe, el destino de la criatura queda en manos del templo.
-
-### 6. Abundancia y Voluntad de la Diosa
-
-Como recipiente viviente del esplendor de Ishtar, debe adornarse con sedas
-finas, perfumes, cosméticos y joyas de oro o lapislázuli, y ofrecer libaciones
-y hospitalidad a viajeros y patrones dignos. Debe gastar al menos **el doble de
-los gastos de manutención mensuales normales para su nivel** en vestimenta,
-acicalamiento, perfumes y hospitalidad, financiando este tren de vida mediante
-los diezmos del templo y los obsequios de sus admiradores. No puede usar su
-magia ni sus encantos para promover el caos o a los enemigos de Ishtar, y todo
-beneficio material directo obtenido por seducción debe destinarse al templo o a
-promover la fe.
+Si una sacerdotisa cae en desgracia por violar las normas de su fe, Ishtar puede
+imponerle penalizaciones, como en el caso de la *Priestess*; estas quedan a
+criterio del Árbitro. La más habitual es el estado **desfavorecido**
+(*disfavored*): cada conjuro divino que lance mientras lo sufra falla con un
+resultado de 1–2 en 1d6, aunque el lanzamiento sigue contando contra sus conjuros
+diarios (RR p. 181 y p. 508). Si el Árbitro quiere aplicar el esplendor carmesí
+con rigor, verse en público desaliñada, sucia o despojada de sus adornos
+sagrados puede imponerle ese estado hasta que satisfaga su oración diaria.
 
 ## Inspiración histórica
 
@@ -409,7 +375,7 @@ mesa permite que la clase tenga peso real más allá de una lista de bonificador
 
 ## La crisis de fe como drama jugable
 
-Quebrantar el voto de pertenencia —por ejemplo, buscando un romance estable o
+Quebrantar el precepto de pertenencia a Ishtar —por ejemplo, buscando un romance estable o
 una relación exclusiva antes del 7º nivel— tiene consecuencias directas en el
 juego:
 
@@ -444,9 +410,9 @@ en la campaña:
 
 | Precepto | Qué exige | Qué restringe |
 | ---------- | ----------- | --------------- |
-| **3. Rito de la Séptima Noche** | Frecuencia semanal (o vigilia / compensación) | Obligación ritual y de hospitalidad |
-| **5. Voto de Pertenencia** | Solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones exclusivas, hijos |
-| **6. Abundancia Sagrada** | Gasto mensual ≥ 2x manutención por nivel | Avaricia o uso del encanto contra la fe |
+| **Tercer precepto** | Frecuencia semanal (o vigilia / compensación) | Obligación ritual y de hospitalidad |
+| **Quinto precepto** | Solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones exclusivas, hijos |
+| **Sexto precepto** | Gasto mensual ≥ 2x manutención por nivel | Avaricia o uso del encanto contra la fe |
 
 De este modo, la jugadora puede emplear sus poderes tácticos sin trabas
 innecesarias, mientras que el gasto mensual, el canto del atardecer y la
