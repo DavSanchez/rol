@@ -372,11 +372,10 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
   ella.** Es una competencia general (RR p. 117) que la sacerdotisa ya recibe
   como poder de clase; si la compra por la vía general no gana nada —el +1 es el
   mismo y no se apila consigo mismo—, así que debe cambiarla por otra competencia
-  general que sí le aporte algo nuevo (Disfraz, Idioma, Callejeo, Interpretar...).
+  general que sí le aporte algo nuevo (Diplomacia, Disfraz, Idioma, Callejeo, Interpretar...).
 - **Diplomacia (*Diplomacy*)** es también general (RR p. 109) y no se apila con
   Seducción. Con Belleza Cautivadora sí se apila, así que sigue siendo útil para
-  parlamentar con criaturas que no se sientan atraídas por ella; pero quien tenga
-  Seducción no debería contar con las dos a la vez.
+  parlamentar con criaturas que no se sientan atraídas por ella.
 
 ### Plantillas de clase
 
