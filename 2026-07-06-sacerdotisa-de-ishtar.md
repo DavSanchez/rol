@@ -337,8 +337,8 @@ adicional a 5º, 9º y 13º nivel.
 **Lista de competencias de clase de la Sacerdotisa de Ishtar:** Alquimia
 (*Alchemy*), Amistad con las bestias (*Beast Friendship*), Bendición divina
 (*Divine Blessing*), Conocimiento (*Knowledge*), Contemplación (*Contemplation*),
-Curación (*Healing*), Cuidado de animales (*Animal Husbandry*), Diletantismo
-arcano (*Arcane Dabbling*), Entrenamiento con armaduras (*Armor Training*),
+Curación (*Healing*), Diletantismo arcano (*Arcane Dabbling*), Diplomacia
+(*Diplomacy*), Entrenamiento con armaduras (*Armor Training*),
 Erudición (*Loremastery*), Familiar (*Familiar*), Imposición de manos (*Laying on
 Hands*), Ingeniería mágica (*Magical Engineering*), Interpretar (*Performance*),
 Lanzamiento imperturbable (*Unflappable Casting*), Magia de batalla
@@ -372,10 +372,14 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
   ella.** Es una competencia general (RR p. 117) que la sacerdotisa ya recibe
   como poder de clase; si la compra por la vía general no gana nada —el +1 es el
   mismo y no se apila consigo mismo—, así que debe cambiarla por otra competencia
-  general que sí le aporte algo nuevo (Diplomacia, Disfraz, Idioma, Callejeo, Interpretar...).
-- **Diplomacia (*Diplomacy*)** es también general (RR p. 109) y no se apila con
-  Seducción. Con Belleza Cautivadora sí se apila, así que sigue siendo útil para
-  parlamentar con criaturas que no se sientan atraídas por ella.
+  general que sí le aporte algo nuevo (Disfraz, Idioma, Callejeo, Interpretar...).
+- **Cuidado de animales (*Animal Husbandry*) se cambia por Diplomacia
+  (*Diplomacy*).** Diplomacia es una competencia general (RR p. 109) que también
+  figura en varias listas de clase del Manual; para mantener las 28 competencias
+  de la lista (42 − nivel máximo; JJ p. 298) sale Cuidado de animales, la menos
+  afín al Templo del Velo. Diplomacia da +1 a las tiradas de reacción al
+  parlamentar y se apila con Belleza Cautivadora, pero no con Seducción ni
+  Intimidación: cubre a las criaturas que no se sientan atraídas por ella.
 
 ### Plantillas de clase
 
