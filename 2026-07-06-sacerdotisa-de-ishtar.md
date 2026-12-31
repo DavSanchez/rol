@@ -32,16 +32,18 @@ una cantora consagrada al esplendor y al deseo?
 
 La clase *Priestess* estándar de ACKS II está pensada para deidades de paz,
 curación y virtud cívica, con preceptos de castidad, pacifismo y servicio
-hospitalario. No encajaba con Ishtar. Al adaptar la clase, dejé el aspecto
-bélico en manos de la *Bladedancer* y centré la sacerdotisa en el amor, la
-hospitalidad sagrada y la seducción.
+hospitalario. No encajaba con Ishtar. Al adaptar la clase, dejé el grueso del
+aspecto bélico en manos de la *Bladedancer* y centré la sacerdotisa en el amor,
+la hospitalidad sagrada y la seducción, con un repertorio y unas competencias
+que conservan el eco guerrero de Ishtar.
 
 El resultado es una clase variante que reemplaza los poderes de la *Priestess*
 estándar — *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al
 dominio de Ishtar: **Belleza Cautivadora**, **Seducción** y **Provocar la
-Pasión**, junto con preceptos que adaptan la lógica de las **nadītu**
-mesopotámicas, las **hieródulas** del mundo antiguo y la tradición de las
-cortesanas consagradas.
+Pasión**, a los que se suma **Percibir intenciones** al cambiar el estilo de
+lucha a dos manos por un poder de clase; todo ello junto con preceptos que
+adaptan la lógica de las **nadītu** mesopotámicas, las **hieródulas** del mundo
+antiguo y la tradición de las cortesanas consagradas.
 
 ## La clase en mecánicas
 
@@ -80,7 +82,7 @@ apila con *Belleza Cautivadora*, pero no con *Diplomacia* ni *Intimidación*.
 
 Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones, cantos o
 coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
-de una criatura inteligente que pueda sentirse atraída por ella:
+de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
 
 - **Acción:** asalto completo, permaneciendo inmóvil y sin realizar ninguna otra
   acción.
@@ -94,7 +96,7 @@ de una criatura inteligente que pueda sentirse atraída por ella:
 
 | Reacción Actual | Efecto |
 | ----------------- | -------- |
-| **Hostil** | Se enfurece y ataca a la sacerdotisa con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
+| **Hostil** | Se enfurece y ataca a la sacerdotisa y a sus aliados con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
 | **Antipática (*Unfriendly*)** | Se vuelve hostil y busca acosar verbal o físicamente a la sacerdotisa durante la duración del efecto |
 | **Neutral** | Se distrae, ignorando sus tareas o deberes para prestar atención a la sacerdotisa durante la duración del efecto |
 | **Indiferente** | Se vuelve amigable y busca ayudar a la sacerdotisa durante la duración del efecto |
@@ -108,7 +110,7 @@ y posicionamiento táctico, no de golpear en primera línea.
 
 No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al cambiar el
 estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
-poder de clase (JJ p. 291 y p. 322), y es también el poder que el veildancer
+poder de clase (JJ p. 291 y p. 323), y es también el poder que el veildancer
 nobirano de Ianna recibe a 4º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
 las intenciones ajenas por mínimas variaciones del lenguaje corporal, la
 inflexión de la voz y la respuesta nerviosa: **siempre conoce el resultado exacto
@@ -153,6 +155,15 @@ las fiestas sagradas de su fe, y reconoce los de otras religiones con una tirada
 de competencia de 11+. Su repertorio de conjuros es el de su templo, no el del
 cruzado.
 
+Al avanzar de nivel, la sacerdotisa obtiene los mismos poderes adicionales que
+la *Priestess* estándar: investigación mágica menor (*Minor Magical Research*) a
+5º nivel —escribir pergaminos y preparar pociones—, claustro (*Cloister*) a 9º
+—adquirir un claustro de al menos 15.000 po y atraer seguidores—, investigación
+mágica mayor (*Major Magical Research*) a 9º —crear armas, anillos y báculos
+mágicos— e investigación mágica suprema (*Supreme Magical Research*) a 11º
+—aprender y lanzar conjuros rituales divinos de 7º a 9º nivel y construir
+constructos mágicos— (RR pp. 65-66).
+
 ### Características de combate
 
 Como sanadoras y misioneras de su diosa, las sacerdotisas reciben escaso
@@ -176,7 +187,7 @@ independientemente de su nivel.
 
 ### Progresión de nivel
 
-| Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros |
+| Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros (1.er nivel) |
 | ------: | ------------: | -------- | ---: | -------: | ----------: | -------: | ----------: | ------------: | ---------: |
 | 1 | 0 | Novicia | 1d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
 | 2 | 2.000 | Hija | 2d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
@@ -221,23 +232,23 @@ precepto de pertenencia a Ishtar.
 ### Repertorio de conjuros
 
 Repertorio sugerido para el Templo del Velo: quince conjuros por nivel, como el
-de la *Priestess* (Valor Divino 4; RR p. 191). Parte de la lista del veildancer
-nobirano de Ianna (*Axioms* 11, pp. 6-7), con los nombres y niveles de ACKS II ya
-aplicados (p. ej. *Light* → *Illumination*, *Protection from Evil* → *Holy Circle*,
-*Hold Person* → *Halt Humanoids*, *Sleep* → *Slumber*, *Cure Wounds* → *Cure
-Injury*, *Glyph of Warding* → *Rune of Warding*, *Commune* → *Communion*, *Insect
-Plague* → *Summon Insect Plague*; *Dispel Magic* y *Holy Circle, Sustained* pasan
-a 3.er nivel, y *Dispel Evil* y *Quest* a 6.º) y completada con conjuros divinos
-del Manual del mismo espíritu (encanto, ilusión, gracia y sigilo). Para no
-empujar a la sacerdotisa a un papel de combatiente se evitan los conjuros de
-combate con alcance personal del veildancer: *Swift Sword* se cambia por
-*Righteous Wrath*, *Invulnerability to Evil* por *Avian Messenger*, *Sword of Fire*
-por *Scry* y *Phoenix Aura* por *Guise Other*. El 6.º nivel, que no existía en
-*Axioms* 11, parte de los diez conjuros de 6.º nivel del hojadanzante (RR p.
-190), con ese cambio de *Phoenix Aura* por *Guise Other*, y añade cinco de
-encanto, ilusión y adivinación (*Bewitch Monster*, *Clairvoyancy, Greater*,
-*Illusory Terrain*, *Slumber, Deep*, *Spectral Figment*). Sustituye al repertorio
-estándar de la *Priestess* para esta variante, si el Árbitro lo aprueba.
+de la *Priestess* (RR p. 191). Parte de la lista del veildancer nobirano de Ianna
+(*Axioms* 11, pp. 6-7), con los nombres y niveles de ACKS II ya aplicados (p. ej.
+*Light* → *Illumination*, *Protection from Evil* → *Holy Circle*, *Hold Person* →
+*Halt Humanoids*, *Sleep* → *Slumber*, *Cure Wounds* → *Cure Injury*, *Glyph of
+Warding* → *Rune of Warding*, *Commune* → *Communion*, *Insect Plague* → *Summon
+Insect Plague*; *Dispel Magic* y *Holy Circle, Sustained* pasan a 3.er nivel, y
+*Dispel Evil* y *Quest* a 6.º) y completada con conjuros divinos del Manual del
+mismo espíritu (encanto, ilusión, gracia y sigilo). Para no empujar a la
+sacerdotisa a un papel de combatiente se evitan los conjuros de combate con
+alcance personal de las listas de origen: *Swift Sword* se cambia por *Righteous
+Wrath*, *Invulnerability to Evil* por *Avian Messenger* y *Sword of Fire* por
+*Scry* (lista del veildancer); y en el 6.º nivel del hojadanzante, que no existía
+en *Axioms* 11, se parte de sus diez conjuros (RR p. 190), se cambia *Phoenix
+Aura* por *Guise Other* y se añade cinco de encanto, ilusión y adivinación
+(*Bewitch Monster*, *Clairvoyancy, Greater*, *Illusory Terrain*, *Slumber, Deep*,
+*Spectral Figment*). Sustituye al repertorio estándar de la *Priestess* para esta
+variante, si el Árbitro lo aprueba.
 
 - **1.er nivel:** Allure, Angelic Choir, Cure Light Injury*, Delay Disease,
   Discern Evil*, Discern Gist, Discern Magic, Holy Circle*, Illumination*,
@@ -377,8 +388,9 @@ y restricciones de su orden:
   oraciones es una actividad dedicada de una hora (6 turnos).
 - Cada séptima noche, la sacerdotisa debe encarnar la hospitalidad sagrada de
   Ishtar de alguna forma —danzar, cantar o tocar instrumentos musicales (o en
-  general usos de la competencia *Interpretación*), servir vino, ungir a un suplicante
-  y compartir su lecho— como bendición viviente de la gracia de la diosa.
+  general usos de la competencia *Interpretar* (*Performance*)), servir vino,
+  ungir a un suplicante y compartir su lecho— como bendición viviente de la
+  gracia de la diosa.
 - La sacerdotisa solo puede tener actividad sexual cuando esta genere beneficio
   directo para el culto o un templo de Ishtar. No puede casarse, mantener relaciones
   románticas ni tener hijos hasta alcanzar el rango de Madre (7º nivel).
@@ -418,9 +430,11 @@ Quebrantar el precepto de pertenencia a Ishtar —por ejemplo, buscando un roman
 una relación exclusiva antes del 7º nivel— tiene consecuencias directas en el
 juego:
 
-1. La sacerdotisa pierde sus poderes divinos.
-2. Para recuperarlos, debe completar una *Quest* (Geas) impuesta por la suma
-   sacerdotisa de su templo.
+1. La sacerdotisa queda **desfavorecida** (*disfavored*) mientras dure la
+   ruptura: sus conjuros divinos fallan con un 1–2 en 1d6 (RR p. 181), y el
+   Árbitro puede agravar la situación si la ofensa es grave o continuada.
+2. La suma sacerdotisa de su templo puede imponerle una *Quest* (Geas) como
+   penitencia para reparar la ofensa.
 3. El conjuro *Atonement* (nivel 5) puede restaurarla si hay verdadero
    arrepentimiento.
 
@@ -433,16 +447,16 @@ arbitrario.
 
 Las dos imágenes que acompañan este artículo muestran a **Aurëlyn**, la suma
 sacerdotisa de Ishtar en la campaña: la primera, como sacerdotisa del Velo en
-sus primeros grados; la segunda, ya como Madre, con el ajuar de su cargo. Aurëlyn
-es una mujer menuda de 32 años, de
-cabello largo y castaño, cintura estrecha y una sonrisa que los patricios de
-Cimbar describían como "peligrosa". Se formó como cortesana sagrada en la
-capital de Chessenta, donde su presencia y su dominio de las artes de corte le
-dieron influencia entre la élite.
+sus primeros grados; la segunda, ya como suma sacerdotisa, con el ajuar de su
+cargo. Aurëlyn es una mujer menuda de 32 años, de cabello largo y castaño,
+cintura estrecha y una sonrisa que los patricios de Cimbar describían como
+"peligrosa". Se formó como cortesana sagrada en la capital de Chessenta, donde
+su presencia y su dominio de las artes de corte le dieron influencia entre la
+élite.
 
-Sus ropajes de lino y seda en púrpura y oro, las joyas de lapislázuli y
-cornalina y la diadema con la estrella de ocho puntas resumen visualmente el
-tono de la clase en partida.
+Sus ropajes de lino y seda escarlata, el velo carmesí, las joyas de oro y la
+estrella de Ishtar —más sobrios en la primera imagen y más suntuosos en la
+segunda— resumen visualmente el tono de la clase en partida.
 
 ## Notas de diseño
 
@@ -451,16 +465,16 @@ en la campaña:
 
 | Precepto | Qué exige | Qué restringe |
 | ---------- | ----------- | --------------- |
-| **Tercer precepto** | Rito nocturno semanal (música, vino, unción y lecho) | Obligación ritual y de hospitalidad |
-| **Cuarto precepto** | Actividad sexual solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones románticas e hijos |
+| **Tercer precepto** | Rito nocturno semanal (música, vino, unción y lecho) | Nada en concreto: es una obligación positiva (ata tiempo y cuerpo) |
+| **Cuarto precepto** | Actividad sexual solo en beneficio del culto | Matrimonio, relaciones románticas e hijos hasta el 7º nivel |
 | **Quinto precepto** | Gasto mensual ≥ 2x manutención por nivel | Avaricia y descuido del esplendor debido |
 
 De este modo, la jugadora puede emplear sus poderes tácticos sin trabas
 innecesarias, mientras que el gasto mensual, la oración del atardecer y la
 séptima noche anclan al personaje en el mundo y sus facciones. Una variante
-particular puede priorizar *Interpretar (cantar)* frente a la danza ritual
-habitual, adaptando el papel de la sacerdotisa como cantora sagrada sin alterar
-la estructura básica de la clase.
+particular puede priorizar *Interpretar: canto* (*Performance (singing)*) frente
+a la danza ritual habitual, adaptando el papel de la sacerdotisa como cantora
+sagrada sin alterar la estructura básica de la clase.
 
 El enfoque toma como referencia parcial el *Ecclesiastic of Aliya* de
 Arbrethil (*Customizing the Clergy*, 2024), que ya planteaba una diosa del
