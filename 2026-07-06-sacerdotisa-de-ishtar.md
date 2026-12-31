@@ -270,16 +270,16 @@ adicional a 5º, 9º y 13º nivel.
 (*Divine Blessing*), Conocimiento (*Knowledge*), Contemplación (*Contemplation*),
 Curación (*Healing*), Cuidado de animales (*Animal Husbandry*), Diletantismo
 arcano (*Arcane Dabbling*), Entrenamiento con armaduras (*Armor Training*),
-Erudición (*Loremastery*), Escuchar a escondidas (*Eavesdropping*), Familiar
-(*Familiar*), Imposición de manos (*Laying on Hands*), Ingeniería mágica
-(*Magical Engineering*), Interpretar (*Performance*), Lanzamiento imperturbable
-(*Unflappable Casting*), Magia silenciosa (*Quiet Magic*), Maestría en
-encantamientos e ilusiones (*Mastery of Enchantments & Illusions*), Música
-mágica (*Magical Music*), Naturalismo (*Naturalism*), Percibir el mal (*Sensing
-Evil*), Percibir el poder (*Sensing Power*), Prestidigitación
-(*Prestidigitation*), Profecía (*Prophecy*), Profesión (*Profession*),
-Resistencia a ilusiones (*Illusion Resistance*), Saber Radiante de Aura (*Bright
-Lore of Aura*) y Sincretismo (*Syncretism*).
+Erudición (*Loremastery*), Familiar (*Familiar*), Imposición de manos (*Laying on
+Hands*), Ingeniería mágica (*Magical Engineering*), Interpretar (*Performance*),
+Lanzamiento de batalla (*Battle Magic*), Lanzamiento imperturbable (*Unflappable
+Casting*), Magia silenciosa (*Quiet Magic*), Maestría en encantamientos e
+ilusiones (*Mastery of Enchantments & Illusions*), Música mágica (*Magical
+Music*), Naturalismo (*Naturalism*), Percibir el mal (*Sensing Evil*), Percibir
+el poder (*Sensing Power*), Prestidigitación (*Prestidigitation*), Profecía
+(*Prophecy*), Profesión (*Profession*), Resistencia a ilusiones (*Illusion
+Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
+(*Syncretism*).
 
 **Cambios respecto a la sacerdotisa estándar:**
 
@@ -287,11 +287,13 @@ Lore of Aura*) y Sincretismo (*Syncretism*).
   su equivalente (mismo +1 a las tiradas de reacción para impresionar e
   intimidar, mismo umbral de 12 o más para quedar embelesado), y el bonificador
   es el mismo: volver a comprarla no aportaría nada. En su lugar entra una sola
-  competencia de clase, **Escuchar a escondidas (*Eavesdropping*)** (RR p. 110):
-  con ella la sacerdotisa escucha los ruidos como un ladrón de su nivel. El
-  Templo del Velo vive de lo que se murmura en antesalas y alcobas, y la escucha
-  le sirve en su oficio sin meterla en el combate: su lista no gana nada marcial
-  y sigue siendo una no combatiente.
+  competencia de clase, **Lanzamiento de batalla (*Battle Magic*)** (RR p. 107):
+  +1 a la iniciativa cuando lanza conjuros, y sus conjuros que exigen tirada de
+  ataque usan la progresión del guerrero. Con el repertorio sugerido más abajo
+  (*Spiritual Weapon*, *Dispel Magic*, *Remove Curse*) no es una competencia
+  muerta, encaja con la faceta guerrera de Ishtar y con el aire de hojadanzante
+  del Templo del Velo, y no altera el chasis no combatiente de la clase (d4, sin
+  armadura, sin cleave ni bonificador de daño).
 - **Imposición de manos (*Laying on Hands*) se conserva.** Al haber desaparecido
   como poder de clase en favor de Provocar la Pasión, la competencia ya no es
   redundante: es la única forma de recuperar la sanación por imposición de manos
@@ -316,7 +318,7 @@ Lore of Aura*) y Sincretismo (*Syncretism*).
 | 7–8 | Cantora (*Chantress*) | Música mágica (*Magical Music*), Interpretar: canto (*Performance (singing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, tocado de sacerdotisa (20 po), chitón escarlata, fajín dorado, velo escarlata, botas altas, mochila, odre, 2 semanas de raciones de hierro, 17 po (carga 2 4/6 st) |
 | 9–10 | Consejera (*Canoness*) | Contemplación (*Contemplation*), Teología 2 (*Theology 2*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), chitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, frasco de agua bendita, odre, 1 semana de raciones de hierro, 15 po (carga 1 5/6 st) |
 | 11–12 | Sanadora (*Medician*) | Imposición de manos (*Laying on Hands*), Curación (*Healing*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, chitón escarlata, fajín de seda dorado, velo escarlata, botas altas, mochila, 2 lb de leña amarga (*bitterwood*), 2 lb de cardo bendito (*blessed thistle*), 2 lb de consuelda (*comfrey*), 2 de cola de caballo (*horsetail*), odre, 1 semana de raciones de hierro (carga 3 st) |
-| 13–14 | Cortesana del Velo (*Beatific*) | Escuchar a escondidas (*Eavesdropping*), Interpretar: danza (*Performance (dancing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), látigo, tocado de sacerdotisa (20 po), chitón escarlata, fajín de seda dorado y velo, botas altas, mochila, frasco de agua bendita, odre, 2 semanas de raciones de hierro, 24 po (carga 2 5/6 st) |
+| 13–14 | Cortesana del Velo (*Beatific*) | Lanzamiento de batalla (*Battle Magic*), Interpretar: danza (*Performance (dancing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), látigo, tocado de sacerdotisa (20 po), chitón escarlata, fajín de seda dorado y velo, botas altas, mochila, frasco de agua bendita, odre, 2 semanas de raciones de hierro, 24 po (carga 2 5/6 st) |
 | 15–16 | Misionera (*Missionary*) | Maestría en encantamientos e ilusiones (*Mastery of Enchantments & Illusions*), Idioma (*Language*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), porra, tocado de sacerdotisa (20 po), chitón de seda escarlata, fajín de seda escarlata, velo escarlata, botas altas, mochila, frasco de agua bendita, libro sagrado (*Los Himnos del Lucero Vespertino*), odre, 1 semana de raciones de hierro, 12 po (carga 2 2/6 st) |
 | 17–18 | Portadora del Lucero (*Lightbringer*) | Bendición divina (*Divine Blessing*), Liderazgo (*Leadership*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, chitón de seda escarlata, fajín de seda dorado, velo escarlata, botas altas, caballo ligero de montar, equipo y silla de montar, 2 alforjas de cuero, odre, 1 semana de raciones de hierro, 2 po (carga 3/6 st con las alforjas y las raciones en el caballo) |
 
@@ -349,10 +351,12 @@ escarlata, como el ajuar de aseo (kohl, aceites), se cuentan como vestidura
 puesta, igual que el tocado, y no suman carga; el modelo de quitón y velo
 escarlata viene también del veildancer (*Axioms* 11, p. 6). La Cortesana del Velo
 sustituye a la Beatífica: como Belleza Cautivadora y Seducción ya conceden Aura
-mística y Seducción, la plantilla reparte esas selecciones en Escuchar a
-escondidas (clase) e Interpretar: danza (general), que sí le aportan algo; su
-látigo es el mismo que lleva la plantilla *Seductive Villainess* de la Sacerdotisa
-de Nasga (Axioms 11, p. 11), y el veildancer también lo incluye entre sus armas.
+mística y Seducción, la plantilla reparte esas selecciones en Lanzamiento de
+batalla (clase) e Interpretar: danza (general), que sí le aportan algo y la
+acercan al veildancer, cuya plantilla *Temple Veildancer* usa *Swashbuckling* e
+Interpretar: danza (*Axioms* 11, p. 6); su látigo es el mismo que lleva la
+plantilla *Seductive Villainess* de la Sacerdotisa de Nasga (Axioms 11, p. 11), y
+el veildancer también lo incluye entre sus armas.
 La Sanadora conserva Imposición de manos: al no ser ya un poder de clase, la
 competencia es la única forma de sanar por imposición de manos.
 
@@ -454,7 +458,9 @@ la estructura básica de la clase.
 El enfoque toma como referencia parcial el *Ecclesiastic of Aliya* de
 Arbrethil (*Customizing the Clergy*, 2024), que ya planteaba una diosa del
 amor sin pacifismo ni castidad, añadiendo aquí las mecánicas de *ACKS II* y el
-conflicto entre devoción institucional y vínculos personales.
+conflicto entre devoción institucional y vínculos personales; el repertorio
+sugerido coincide en buena parte con la lista de Aliya de ese artículo (encanto,
+ilusión, sigilo y una sanación contenida), aunque limitado a conjuros del Manual.
 
 ## Disponibilidad
 
