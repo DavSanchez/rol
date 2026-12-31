@@ -47,106 +47,7 @@ poderes de nivel —**Ganarse voluntades** (*Beguile Humanoid*) a 5º y **Cautiv
 junto con preceptos que se inspiran en las **nadītu** mesopotámicas y **hetairai** griegas,
 las **hieródulas** del mundo antiguo y las tradiciones que rodean la *hierogamia*.
 
-## La clase en mecánicas
-
-| Aspecto | Detalle |
-| --------- | --------- |
-| **Atributo clave** | Voluntad (*WIL*) y Carisma (*CHA*), 9+ en ambos |
-| **Requisitos** | Ninguno |
-| **DG** | 1d4 por nivel |
-| **Armadura** | Ninguna — sin armadura ni escudos |
-| **Armas** | Dardos, dagas, porras y látigos |
-| **Ataque** | 10+ a niveles 1–3, mejorando 2 puntos cada 6 niveles |
-| **Salvaciones** | Como cruzado: 13+/10+/16+/13+/15+ a niveles 1–2, mejorando 2 puntos cada 4 niveles |
-
-Sin armadura y con d4 de golpe, una sacerdotisa de Ishtar no está hecha para el
-combate cuerpo a cuerpo. Su fuerza reside en alterar reacciones sociales,
-controlar el ritmo de un encuentro y canalizar el favor de la diosa.
-
-### Belleza Cautivadora (*Alluring Beauty*)
-
-Reemplaza a *Consolation*. La sacerdotisa proyecta un aura glamurosa que
-asombra, deslumbra y seduce a quienes están en su presencia. Obtiene un
-bonificador de **+1 a las tiradas de reacción** para impresionar e intimidar a
-quienes encuentra. Si este bonificador da como resultado un total de **12 o
-más**, los sujetos actúan como si estuvieran *hechizados* (*bewitched*) mientras
-permanezcan en su presencia. Equivale a la competencia *Mystic Aura* elegida
-como poder de clase.
-
-### Seducción (*Seduction*)
-
-Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o se ha entrenado
-para serlo. Recibe un **+1 a las tiradas de reacción** al interactuar con criaturas
-potencialmente atraídas por ella. Este bonificador se apila con *Belleza Cautivadora*,
-pero no con *Diplomacia* ni *Intimidación*.
-
-### Provocar la Pasión (*Provoke the Passion*)
-
-Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones y
-coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
-de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
-
-- **Acción:** asalto completo, permaneciendo inmóvil y sin realizar ninguna otra
-  acción.
-- **Alcance:** 30' (9 m); el objetivo debe poder verla y oírla.
-- **Salvación:** tirada de salvación contra **Conjuros** (el Árbitro puede
-  otorgar bonificadores o penalizadores según las circunstancias, el
-  temperamento de la criatura, su entrenamiento o su familiaridad con ella).
-- **Duración:** **1d4 asaltos + 1 asalto por nivel** de la sacerdotisa (si la
-  salvación tiene éxito, no queda provocada).
-- **Efecto:** depende de la reacción actual del objetivo:
-
-| Reacción Actual | Efecto |
-| ----------------- | -------- |
-| **Hostil** | Se enfurece y ataca a la sacerdotisa y a sus aliados con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
-| **Antipática (*Unfriendly*)** | Se vuelve hostil y busca acosar verbal o físicamente a la sacerdotisa durante la duración del efecto |
-| **Neutral** | Se distrae, ignorando sus tareas o deberes para prestar atención a la sacerdotisa durante la duración del efecto |
-| **Indiferente** | Se vuelve amigable y busca ayudar a la sacerdotisa durante la duración del efecto |
-| **Amistosa** | Queda prendada, ayudando a la sacerdotisa como si estuviera *hechizada* durante la duración del efecto |
-
-Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
-provocada, esta se enfurece inmediatamente. Es un poder de control social
-y posicionamiento táctico, no de golpear en primera línea.
-
-### Ganarse voluntades (*Beguile Humanoid*) y Cautivar la voluntad (*Bewitch Humanoid*)
-
-No sustituyen a ningún poder de la sacerdotisa estándar: se obtienen al cambiar
-el estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por dos
-poderes de clase bloqueados hasta niveles superiores (1 poder inicial → 1 poder a
-5º nivel y 1 poder a 9º; JJ pp. 306-307).
-
-**5º nivel — Ganarse voluntades (*Beguile Humanoid*).** Una vez al día, como
-aptitud mágica (*spell-like ability*), la sacerdotisa puede lanzar *Beguile Humanoid*
-(RR p. 197) sobre un humanoide vivo de menos de 5 DG. Las criaturas ya
-*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
-un penalizador de **−4 a la tirada de salvación** contra este efecto. Si el
-objetivo o sus aliados están siendo amenazados o atacados por la sacerdotisa o
-sus aliados al lanzar el conjuro, recibe un +5 a la salvación. El objetivo ve a
-la sacerdotisa como un amigo querido y camarada de confianza durante un día (o
-hasta que el conjuro se disipe), la interpreta siempre de la forma más
-favorable, puede permitirle entrar en zonas reservadas o cubrir sus actividades,
-y solo la obediencia directa —tratarla como a un autómata o darle órdenes como a
-un sirviente— puede concederle una nueva salvación a criterio del Árbitro. Si
-estalla un combate entre la sacerdotisa y aliados del objetivo, este intenta
-primero desarmarlo verbalmente y luego lucha contra quien inició la violencia,
-con ataques no letales a ser posible. El conjuro ya figura en el repertorio
-sugerido de 2º nivel; este poder le permite lanzarlo sin gastar espacio y con
-−4 a la salvación de los objetivos ya cautivados por su aura.
-
-**9º nivel — Cautivar la voluntad (*Bewitch Humanoid*).** Una vez al día, con un
-tiempo de lanzamiento de 1 asalto, la sacerdotisa puede lanzar *Bewitch
-Humanoid* (RR p. 198) sobre un humanoide vivo de menos de 9 DG. Las criaturas ya
-*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
-también un penalizador de **−4 a la tirada de salvación** contra este efecto. Como
-en el conjuro original, si el objetivo o sus aliados están siendo amenazados o
-atacados por la sacerdotisa o sus aliados al lanzarlo, recibe un +5 a la
-salvación. El efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma
-indefinida hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
-vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 12,
-y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
-sobre un alma el vínculo que su aura solo sostiene mientras está presente.
-
-## La clase según el Manual
+## La Sacerdotisa de Ishtar
 
 | | |
 | ------------------------- | ----------------------------------------------------- |
@@ -166,33 +67,9 @@ enviadas desde sus templos al mundo por orden de las matriarcas. Muchas caen
 presa del mundo o de sus tentaciones, pero unas pocas ascienden en poder y
 amplían el alcance e influencia de su orden.
 
-Los poderes de clase iniciales son los tres descritos más arriba —Belleza
-Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y Provocar la Pasión
-(*Provoke the Passion*)—, que sustituyen a Consolación (*Consolation*), Diplomacia
-(*Diplomacy*) e Imposición de Manos (*Lay on Hands*). Más adelante desbloquea los
-dos poderes de nivel descritos arriba —Ganarse voluntades (*Beguile Humanoid*) a
-5º y Cautivar la voluntad (*Bewitch Humanoid*) a 9º—, que no sustituyen a ningún
-poder: se obtienen al cambiar el estilo de lucha a dos manos (el del bastón en la
-sacerdotisa estándar) por dos poderes bloqueados hasta esos niveles (JJ pp.
-306-307). La magia divina (*Divine Magic*), la pureza del cuerpo (*Purity of the
-Body*) y la teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
-de su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas
-las mágicas— y ha recibido instrucción religiosa en su templo, de modo que
-identifica automáticamente los símbolos, las firmas de conjuros, los atavíos y
-las fiestas sagradas de su fe, y reconoce los de otras religiones con una tirada
-de competencia de 11+. Su repertorio de conjuros es el de su templo, no el del
-cruzado.
-
-Al avanzar de nivel, la sacerdotisa obtiene los mismos poderes adicionales que
-la *Priestess* estándar: investigación mágica menor (*Minor Magical Research*) a
-5º nivel —escribir pergaminos y preparar pociones—, claustro (*Cloister*) a 9º
-—adquirir un claustro de al menos 15.000 po y atraer seguidores—, investigación
-mágica mayor (*Major Magical Research*) a 9º —crear armas, anillos y báculos
-mágicos— e investigación mágica suprema (*Supreme Magical Research*) a 11º
-—aprender y lanzar conjuros rituales divinos de 7º a 9º nivel y construir
-constructos mágicos— (RR pp. 65-66). Además, por el trueque del estilo a dos
-manos, esta variante desbloquea Ganarse voluntades (*Beguile Humanoid*) a 5º
-nivel y Cautivar la voluntad (*Bewitch Humanoid*) a 9º (véase arriba).
+Sin armadura y con d4 de golpe, una sacerdotisa de Ishtar no está hecha para el
+combate cuerpo a cuerpo. Su fuerza reside en alterar reacciones sociales,
+controlar el ritmo de un encuentro y canalizar el favor de la diosa.
 
 ### Características de combate
 
@@ -309,6 +186,115 @@ para esta variante, si el Árbitro lo aprueba.
   Illusory Terrain; Prophetic Dream; Quest; Slumber, Deep; Spectral Figment;
   Summon Winged Herald.
 
+### Poderes de clase
+
+Los poderes de clase iniciales son los tres descritos a continuación —Belleza
+Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y Provocar la Pasión
+(*Provoke the Passion*)—, que sustituyen a Consolación (*Consolation*), Diplomacia
+(*Diplomacy*) e Imposición de Manos (*Lay on Hands*).
+
+#### Belleza Cautivadora (*Alluring Beauty*)
+
+Reemplaza a *Consolation*. La sacerdotisa proyecta un aura glamurosa que
+asombra, deslumbra y seduce a quienes están en su presencia. Obtiene un
+bonificador de **+1 a las tiradas de reacción** para impresionar e intimidar a
+quienes encuentra. Si este bonificador da como resultado un total de **12 o
+más**, los sujetos actúan como si estuvieran *hechizados* (*bewitched*) mientras
+permanezcan en su presencia. Equivale a la competencia *Mystic Aura* elegida
+como poder de clase.
+
+#### Seducción (*Seduction*)
+
+Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o se ha entrenado
+para serlo. Recibe un **+1 a las tiradas de reacción** al interactuar con criaturas
+potencialmente atraídas por ella. Este bonificador se apila con *Belleza Cautivadora*,
+pero no con *Diplomacia* ni *Intimidación*.
+
+#### Provocar la Pasión (*Provoke the Passion*)
+
+Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones y
+coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
+de una criatura inteligente que pueda sentirse atraída por ella (JJ p. 324):
+
+- **Acción:** asalto completo, permaneciendo inmóvil y sin realizar ninguna otra
+  acción.
+- **Alcance:** 30' (9 m); el objetivo debe poder verla y oírla.
+- **Salvación:** tirada de salvación contra **Conjuros** (el Árbitro puede
+  otorgar bonificadores o penalizadores según las circunstancias, el
+  temperamento de la criatura, su entrenamiento o su familiaridad con ella).
+- **Duración:** **1d4 asaltos + 1 asalto por nivel** de la sacerdotisa (si la
+  salvación tiene éxito, no queda provocada).
+- **Efecto:** depende de la reacción actual del objetivo:
+
+| Reacción Actual | Efecto |
+| ----------------- | -------- |
+| **Hostil** | Se enfurece y ataca a la sacerdotisa y a sus aliados con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
+| **Antipática (*Unfriendly*)** | Se vuelve hostil y busca acosar verbal o físicamente a la sacerdotisa durante la duración del efecto |
+| **Neutral** | Se distrae, ignorando sus tareas o deberes para prestar atención a la sacerdotisa durante la duración del efecto |
+| **Indiferente** | Se vuelve amigable y busca ayudar a la sacerdotisa durante la duración del efecto |
+| **Amistosa** | Queda prendada, ayudando a la sacerdotisa como si estuviera *hechizada* durante la duración del efecto |
+
+Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
+provocada, esta se enfurece inmediatamente. Es un poder de control social
+y posicionamiento táctico, no de golpear en primera línea.
+
+#### Magia divina, pureza del cuerpo y teología
+
+La magia divina (*Divine Magic*), la pureza del cuerpo (*Purity of the Body*) y la
+teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder de
+su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas las
+mágicas— y ha recibido instrucción religiosa en su templo, de modo que identifica
+automáticamente los símbolos, las firmas de conjuros, los atavíos y las fiestas
+sagradas de su fe, y reconoce los de otras religiones con una tirada de competencia
+de 11+. Su repertorio de conjuros es el de su templo, no el del cruzado.
+
+#### Poderes de clase adicionales
+
+Al avanzar de nivel, la sacerdotisa obtiene los mismos poderes adicionales que la
+*Priestess* estándar: investigación mágica menor (*Minor Magical Research*) a 5º
+nivel —escribir pergaminos y preparar pociones—, claustro (*Cloister*) a 9º
+—adquirir un claustro de al menos 15.000 po y atraer seguidores—, investigación
+mágica mayor (*Major Magical Research*) a 9º —crear armas, anillos y báculos
+mágicos— e investigación mágica suprema (*Supreme Magical Research*) a 11º
+—aprender y lanzar conjuros rituales divinos de 7º a 9º nivel y construir
+constructos mágicos— (RR pp. 65-66).
+
+Además, al cambiar el estilo de lucha a dos manos —el que la *Priestess* gasta en
+el bastón— por dos poderes de clase bloqueados hasta niveles superiores (1 poder
+inicial → 1 poder a 5º nivel y 1 poder a 9º; JJ pp. 306-307), esta variante
+desbloquea los dos poderes siguientes:
+
+**5º nivel — Ganarse voluntades (*Beguile Humanoid*).** Una vez al día, como
+aptitud mágica (*spell-like ability*), la sacerdotisa puede lanzar *Beguile Humanoid*
+(RR p. 197) sobre un humanoide vivo de menos de 5 DG. Las criaturas ya
+*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
+un penalizador de **−4 a la tirada de salvación** contra este efecto. Si el
+objetivo o sus aliados están siendo amenazados o atacados por la sacerdotisa o
+sus aliados al lanzar el conjuro, recibe un +5 a la salvación. El objetivo ve a
+la sacerdotisa como un amigo querido y camarada de confianza durante un día (o
+hasta que el conjuro se disipe), la interpreta siempre de la forma más
+favorable, puede permitirle entrar en zonas reservadas o cubrir sus actividades,
+y solo la obediencia directa —tratarla como a un autómata o darle órdenes como a
+un sirviente— puede concederle una nueva salvación a criterio del Árbitro. Si
+estalla un combate entre la sacerdotisa y aliados del objetivo, este intenta
+primero desarmarlo verbalmente y luego lucha contra quien inició la violencia,
+con ataques no letales a ser posible. El conjuro ya figura en el repertorio
+sugerido de 2º nivel; este poder le permite lanzarlo sin gastar espacio y con
+−4 a la salvación de los objetivos ya cautivados por su aura.
+
+**9º nivel — Cautivar la voluntad (*Bewitch Humanoid*).** Una vez al día, con un
+tiempo de lanzamiento de 1 asalto, la sacerdotisa puede lanzar *Bewitch
+Humanoid* (RR p. 198) sobre un humanoide vivo de menos de 9 DG. Las criaturas ya
+*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
+también un penalizador de **−4 a la tirada de salvación** contra este efecto. Como
+en el conjuro original, si el objetivo o sus aliados están siendo amenazados o
+atacados por la sacerdotisa o sus aliados al lanzarlo, recibe un +5 a la
+salvación. El efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma
+indefinida hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
+vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 12,
+y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
+sobre un alma el vínculo que su aura solo sostiene mientras está presente.
+
 ### Competencias de clase
 
 **Progresión de competencias:** A 1º nivel, la sacerdotisa elige una competencia
@@ -340,7 +326,7 @@ Resistance*), Saber Radiante de Aura (*Bright Lore of Aura*) y Sincretismo
   es el mismo: volver a comprarla no aportaría nada. En su lugar entra una sola
   competencia de clase, **Magia de batalla (*Battle Magic*)** (RR p. 107):
   +1 a la iniciativa cuando lanza conjuros, y sus conjuros que exigen tirada de
-  ataque usan la progresión del guerrero. Con el repertorio sugerido más abajo
+  ataque usan la progresión del guerrero. Con el repertorio sugerido
   (*Spiritual Weapon*, *Dispel Magic*, *Remove Curse*) no es una competencia
   muerta, encaja con la faceta guerrera de Ishtar y con el aire de hojadanzante
   del Templo de la Espada y el Velo, y no altera el chasis no combatiente de la clase
