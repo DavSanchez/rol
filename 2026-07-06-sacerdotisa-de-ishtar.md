@@ -246,35 +246,37 @@ Wrath*, *Invulnerability to Evil* por *Avian Messenger* y *Sword of Fire* por
 *Scry* (lista del veildancer); y en el 6.º nivel del hojadanzante, que no existía
 en *Axioms* 11, se parte de sus diez conjuros (RR p. 190), se cambia *Phoenix
 Aura* por *Guise Other* y se añaden cinco de encanto, ilusión y adivinación
-(*Bewitch Monster*, *Clairvoyancy, Greater*, *Illusory Terrain*, *Slumber, Deep*,
+(*Bewitch Monster*; *Clairvoyancy, Greater*; *Illusory Terrain*; *Slumber, Deep*;
 *Spectral Figment*). Se evita *Dark Whisper* —conjuro de muerte que no encaja con
 una diosa legal— y su lugar lo ocupa *Cure Moderate Injury*, del repertorio
 estándar de la *Priestess*. Sustituye al repertorio estándar de la *Priestess*
 para esta variante, si el Árbitro lo aprueba.
 
-- **1.er nivel:** Allure, Angelic Choir, Cure Light Injury*, Delay Disease,
-  Discern Evil*, Discern Gist, Discern Magic, Holy Circle*, Illumination*,
-  Predict Weather, Purify Food and Water*, Remove Fear*, Salving Rest, Sanctuary,
-  Word of Command.
-- **2º nivel:** Augury, Beguile Humanoid, Bewitch Beast, Cure Moderate Injury*,
-  Discern Bewitchment*, Energy Protection, Halt Humanoids, Holy Blessing*, Holy
-  Chant, Noiselessness, Righteous Wrath, Shimmer, Slumber, Speak with Beasts,
-  Spiritual Weapon.
-- **3.er nivel:** Avian Messenger, Clairaudiency, Clairvoyancy, Cure Disease*,
-  Dispel Magic, Growth, Beast, Holy Circle, Sustained*, Holy Prayer,
-  Illumination, Perpetual*, Phantasmal Figment, Remove Curse*, Rune of Warding,
-  Speak with Dead, Striking, Winged Flight.
-- **4º nivel:** Create Water, Cure Serious Injury*, Death Ward, Divination, Energy
-  Invulnerability, Inaudibility, Indiscernibility, Invisibility, Inspire Awe*,
-  Neutralize Poison*, Skinchange, Smite Undead*, Speak with Plants, Spellward
-  Other, Tongues*.
-- **5º nivel:** Atonement, Communion, Cone of Fear, Create Food, Dominate Monster,
-  Fate, Fiery Pillar, Forgetfulness, Guise Self, Restore Life and Limb*, Scry,
-  Strength of Mind*, Summon Insect Plague, True Seeing, Vigor.
-- **6º nivel:** Banner of Invincibility, Barrier of Blades, Bath of the Goddess,
-  Bewitch Monster, Blast Ward, Greater, Clairvoyancy, Greater, Dispel Evil*,
-  Guise Other, Hidden Host, Illusory Terrain, Prophetic Dream, Quest, Slumber,
-  Deep, Spectral Figment, Summon Winged Herald.
+- **1.er nivel:** Allure; Angelic Choir; Cure Light Injury*; Delay Disease;
+  Discern Evil*; Discern Gist; Discern Magic; Holy Circle*; Illumination*;
+  Predict Weather; Purify Food and Water*; Remove Fear*; Salving Rest;
+  Sanctuary; Word of Command.
+- **2º nivel:** Augury; Beguile Humanoid; Bewitch Beast;
+  Cure Moderate Injury*; Discern Bewitchment*; Energy Protection;
+  Halt Humanoids; Holy Blessing*; Holy Chant; Noiselessness; Righteous Wrath;
+  Shimmer; Slumber; Speak with Beasts; Spiritual Weapon.
+- **3.er nivel:** Avian Messenger; Clairaudiency; Clairvoyancy; Cure Disease*;
+  Dispel Magic; Growth, Beast; Holy Circle, Sustained*; Holy Prayer;
+  Illumination, Perpetual*; Phantasmal Figment; Remove Curse*;
+  Rune of Warding; Speak with Dead; Striking; Winged Flight.
+- **4º nivel:** Create Water; Cure Serious Injury*; Death Ward; Divination;
+  Energy Invulnerability; Inaudibility; Indiscernibility; Invisibility;
+  Inspire Awe*; Neutralize Poison*; Skinchange; Smite Undead*;
+  Speak with Plants; Spellward Other; Tongues*.
+- **5º nivel:** Atonement; Communion; Cone of Fear; Create Food;
+  Dominate Monster; Fate; Fiery Pillar; Forgetfulness; Guise Self;
+  Restore Life and Limb*; Scry; Strength of Mind*; Summon Insect Plague;
+  True Seeing; Vigor.
+- **6º nivel:** Banner of Invincibility; Barrier of Blades;
+  Bath of the Goddess; Bewitch Monster; Blast Ward, Greater;
+  Clairvoyancy, Greater; Dispel Evil*; Guise Other; Hidden Host;
+  Illusory Terrain; Prophetic Dream; Quest; Slumber, Deep; Spectral Figment;
+  Summon Winged Herald.
 
 ### Competencias de clase
 
