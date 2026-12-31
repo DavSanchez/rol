@@ -24,7 +24,7 @@ tags:
 
 Cuando empecé a dirigir *ACKS II* en mi campaña de los Antiguos Imperios, uno de
 los primeros personajes que crearon mis jugadoras fue una
-[hojadanzante o bailarina de espadas (Bladedancer)](http://autarch.com/) de Ishtar, una guerrera
+hojadanzante o bailarina de espadas (*Bladedancer*) de Ishtar, una guerrera
 consagrada a la diosa mesopotámica del amor y la guerra. Reutilizando mucho de la
 deidad Ianna de la ambientación por defecto de ACKS, el Imperio de Aura, y siendo
 que Ishtar/Ianna es una diosa dual, de amor y guerra, y que suplementos como
@@ -295,6 +295,38 @@ vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 1
 y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
 sobre un alma el vínculo que su aura solo sostiene mientras está presente.
 
+### Código de conducta
+
+La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
+de Ishtar no vive enclaustrada en un templo, pero lleva consigo las obligaciones
+y restricciones de su orden:
+
+- La sacerdotisa debe vestir siempre las túnicas, velos o fajines color escarlata
+  o azafrán de Ishtar —junto con kohl y aceites perfumados— cuando esté en público.
+- La sacerdotisa debe ofrecer oraciones a Ishtar al anochecer. Realizar las
+  oraciones es una actividad dedicada de una hora (6 turnos).
+- Cada séptima noche, la sacerdotisa debe encarnar la hospitalidad sagrada de
+  Ishtar de alguna forma —danzar, cantar o tocar instrumentos musicales (o en
+  general usos de la competencia *Interpretar* (*Performance*)), servir vino,
+  ungir a un suplicante y compartir su lecho— como bendición viviente de la
+  gracia de la diosa.
+- La sacerdotisa solo puede tener actividad sexual cuando esta genere beneficio
+  directo para el culto o un templo de Ishtar. No puede casarse, mantener relaciones
+  románticas ni tener hijos hasta alcanzar el rango de Madre (7º nivel).
+- La sacerdotisa debe adornarse con sedas finas, perfumes, cosméticos y joyas de
+  oro o lapislázuli, ofrecer libaciones y hospitalidad a viajeros y patrones
+  dignos, y gastar al menos el doble de los gastos de manutención mensuales
+  normales para su nivel —financiado con su actividad de culto (ver punto anterior),
+  obsequios de sus admiradores o aventuras—.
+- La sacerdotisa no puede usar su magia divina para propósitos ilegítimos o caóticos.
+
+Si una sacerdotisa cae en desgracia por violar las normas de su fe, la diosa puede
+imponerle penalizaciones, como en el caso de la *Priestess*; estas quedan a
+criterio del Árbitro. La más habitual es el estado **desfavorecido**
+(*disfavored*): cada conjuro divino que lance mientras lo sufra falla con un
+resultado de 1–2 en 1d6, aunque el lanzamiento sigue contando contra sus conjuros
+diarios (RR p. 181 y p. 508).
+
 ### Competencias de clase
 
 **Progresión de competencias:** A 1º nivel, la sacerdotisa elige una competencia
@@ -397,38 +429,6 @@ plantilla *Seductive Villainess* de la Sacerdotisa de Nasga (Axioms 11, p. 11), 
 el veildancer también lo incluye entre sus armas.
 La Sanadora conserva Imposición de manos: al no ser ya un poder de clase, la
 competencia es la única forma de sanar por imposición de manos.
-
-## Código de conducta
-
-La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
-de Ishtar no vive enclaustrada en un templo, pero lleva consigo las obligaciones
-y restricciones de su orden:
-
-- La sacerdotisa debe vestir siempre las túnicas, velos o fajines color escarlata
-  o azafrán de Ishtar —junto con kohl y aceites perfumados— cuando esté en público.
-- La sacerdotisa debe ofrecer oraciones a Ishtar al anochecer. Realizar las
-  oraciones es una actividad dedicada de una hora (6 turnos).
-- Cada séptima noche, la sacerdotisa debe encarnar la hospitalidad sagrada de
-  Ishtar de alguna forma —danzar, cantar o tocar instrumentos musicales (o en
-  general usos de la competencia *Interpretar* (*Performance*)), servir vino,
-  ungir a un suplicante y compartir su lecho— como bendición viviente de la
-  gracia de la diosa.
-- La sacerdotisa solo puede tener actividad sexual cuando esta genere beneficio
-  directo para el culto o un templo de Ishtar. No puede casarse, mantener relaciones
-  románticas ni tener hijos hasta alcanzar el rango de Madre (7º nivel).
-- La sacerdotisa debe adornarse con sedas finas, perfumes, cosméticos y joyas de
-  oro o lapislázuli, ofrecer libaciones y hospitalidad a viajeros y patrones
-  dignos, y gastar al menos el doble de los gastos de manutención mensuales
-  normales para su nivel —financiado con su actividad de culto (ver punto anterior),
-  obsequios de sus admiradores o aventuras—.
-- La sacerdotisa no puede usar su magia divina para propósitos ilegítimos o caóticos.
-
-Si una sacerdotisa cae en desgracia por violar las normas de su fe, la diosa puede
-imponerle penalizaciones, como en el caso de la *Priestess*; estas quedan a
-criterio del Árbitro. La más habitual es el estado **desfavorecido**
-(*disfavored*): cada conjuro divino que lance mientras lo sufra falla con un
-resultado de 1–2 en 1d6, aunque el lanzamiento sigue contando contra sus conjuros
-diarios (RR p. 181 y p. 508).
 
 ## Inspiración histórica
 
