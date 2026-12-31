@@ -245,7 +245,7 @@ alcance personal de las listas de origen: *Swift Sword* se cambia por *Righteous
 Wrath*, *Invulnerability to Evil* por *Avian Messenger* y *Sword of Fire* por
 *Scry* (lista del veildancer); y en el 6.º nivel del hojadanzante, que no existía
 en *Axioms* 11, se parte de sus diez conjuros (RR p. 190), se cambia *Phoenix
-Aura* por *Guise Other* y se añade cinco de encanto, ilusión y adivinación
+Aura* por *Guise Other* y se añaden cinco de encanto, ilusión y adivinación
 (*Bewitch Monster*, *Clairvoyancy, Greater*, *Illusory Terrain*, *Slumber, Deep*,
 *Spectral Figment*). Sustituye al repertorio estándar de la *Priestess* para esta
 variante, si el Árbitro lo aprueba.
