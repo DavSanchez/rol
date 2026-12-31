@@ -218,6 +218,46 @@ precepto de pertenencia a Ishtar.
 | 13 | 6 | 6 | 6 | 5 | 5 | 3 |
 | 14 | 6 | 6 | 6 | 6 | 5 | 5 |
 
+### Repertorio de conjuros
+
+Repertorio sugerido para el Templo del Velo: quince conjuros por nivel, como el
+de la *Priestess* (Valor Divino 4; RR p. 191). Parte de la lista del veildancer
+nobirano de Ianna (*Axioms* 11, pp. 6-7), con los nombres y niveles de ACKS II ya
+aplicados (p. ej. *Light* → *Illumination*, *Protection from Evil* → *Holy Circle*,
+*Hold Person* → *Halt Humanoids*, *Sleep* → *Slumber*, *Cure Wounds* → *Cure
+Injury*, *Glyph of Warding* → *Rune of Warding*, *Commune* → *Communion*, *Insect
+Plague* → *Summon Insect Plague*; *Dispel Magic* y *Holy Circle, Sustained* pasan
+a 3.er nivel, y *Dispel Evil* y *Quest* a 6.º) y completada con conjuros divinos
+del Manual del mismo espíritu (encanto, ilusión, gracia y sigilo). El 6.º nivel,
+que no existía en *Axioms* 11, toma los diez conjuros del repertorio de 6.º nivel
+del hojadanzante (RR p. 190) y añade cinco de ese mismo carácter. Sustituye al
+repertorio estándar de la *Priestess* para esta variante, si el Árbitro lo
+aprueba.
+
+- **1.er nivel:** Allure, Angelic Choir, Cure Light Injury*, Delay Disease,
+  Discern Evil*, Discern Gist, Discern Magic, Holy Circle*, Illumination*,
+  Predict Weather, Purify Food and Water*, Remove Fear*, Salving Rest, Sanctuary,
+  Word of Command.
+- **2º nivel:** Augury, Beguile Humanoid, Bewitch Beast, Dark Whisper, Discern
+  Bewitchment*, Energy Protection, Halt Humanoids, Holy Blessing*, Holy Chant,
+  Noiselessness, Shimmer, Slumber, Speak with Beasts, Spiritual Weapon, Swift
+  Sword.
+- **3.er nivel:** Clairaudiency, Clairvoyancy, Cure Disease*, Dispel Magic,
+  Growth, Beast, Holy Circle, Sustained*, Holy Prayer, Illumination, Perpetual*,
+  Invulnerability to Evil*, Phantasmal Figment, Remove Curse*, Rune of Warding,
+  Speak with Dead, Striking, Winged Flight.
+- **4º nivel:** Create Water, Cure Serious Injury*, Death Ward, Divination, Energy
+  Invulnerability, Inaudibility, Indiscernibility, Invisibility, Inspire Awe*,
+  Neutralize Poison*, Skinchange, Smite Undead*, Speak with Plants, Spellward
+  Other, Tongues*.
+- **5º nivel:** Atonement, Communion, Cone of Fear, Create Food, Dominate Monster,
+  Fate, Fiery Pillar, Forgetfulness, Guise Self, Restore Life and Limb*, Strength
+  of Mind*, Summon Insect Plague, Sword of Fire, True Seeing, Vigor.
+- **6º nivel:** Banner of Invincibility, Barrier of Blades, Bath of the Goddess,
+  Bewitch Monster, Blast Ward, Greater, Clairvoyancy, Greater, Dispel Evil*,
+  Hidden Host, Illusory Terrain, Phoenix Aura, Prophetic Dream, Quest, Slumber,
+  Deep, Spectral Figment, Summon Winged Herald.
+
 ### Competencias de clase
 
 **Progresión de competencias:** A 1.er nivel, la sacerdotisa elige una competencia
