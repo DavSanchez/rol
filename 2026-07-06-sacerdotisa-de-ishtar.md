@@ -46,7 +46,7 @@ cortesanas consagradas.
 ## La clase en mecánicas
 
 | Aspecto | Detalle |
-|---------|---------|
+| --------- | --------- |
 | **Atributo clave** | Voluntad (*WIL*) y Carisma (*CHA*), 9+ en ambos |
 | **Requisitos** | Ninguno |
 | **DG** | 1d4 por nivel |
@@ -93,7 +93,7 @@ de una criatura inteligente que pueda sentirse atraída por ella:
 - **Efecto:** depende de la reacción actual del objetivo:
 
 | Reacción Actual | Efecto |
-|-----------------|--------|
+| ----------------- | -------- |
 | **Hostil** | Se enfurece y ataca a la sacerdotisa con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
 | **Antipática (*Unfriendly*)** | Se vuelve hostil y busca acosar verbal o físicamente a la sacerdotisa durante la duración del efecto |
 | **Neutral** | Se distrae, ignorando sus tareas o deberes para prestar atención a la sacerdotisa durante la duración del efecto |
@@ -109,7 +109,7 @@ y posicionamiento táctico, no de golpear en primera línea.
 No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al trocar el
 estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
 poder de clase (JJ p. 291 y p. 322), y es también el poder que el veildancer
-nobirano de Ianna recibe a 4.º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
+nobirano de Ianna recibe a 4º nivel (*Axioms* 11, p. 5). La sacerdotisa percibe
 las intenciones ajenas por mínimas variaciones del lenguaje corporal, la
 inflexión de la voz y la respuesta nerviosa: **siempre conoce el resultado exacto
 de la reacción** de las criaturas con las que interactúa (Hostil, Antipática,
@@ -119,8 +119,8 @@ que lo son).
 
 ## La clase según el Manual
 
-|  |  |
-|-------------------------|-----------------------------------------------------|
+| | |
+| ------------------------- | ----------------------------------------------------- |
 | **Atributo clave** | Voluntad (*WIL*) y Carisma (*CHA*) |
 | **Requisitos** | Ninguno (mínimo 9 en los atributos clave) |
 | **Dados de golpe** | 1d4 |
@@ -163,7 +163,7 @@ dagas, porras y látigos. No tienen competencia con armadura.
 Tienen competencia con los estilos de lucha de arma única y arma a distancia
 (*missile weapon*), comunes a todas las clases, pero no con el estilo a dos
 manos, el de arma doble ni el de arma y escudo. El estilo a dos manos que la
-sacerdotisa estándar gasta en el bastón se ha trocado en su poder de clase
+sacerdotisa estándar gasta en el bastón se ha intercambiado en su poder de clase
 Percibir intenciones (*Perceive Intentions*).
 
 **Progresión de combate:** Las sacerdotisas mejoran su tirada de ataque solo dos
@@ -177,7 +177,7 @@ independientemente de su nivel.
 ### Progresión de nivel
 
 | Nivel | Experiencia | Título | DG | Ataque | Parálisis | Muerte | Explosión | Implementos | Conjuros |
-|------:|------------:|--------|---:|-------:|----------:|-------:|----------:|------------:|---------:|
+| ------: | ------------: | -------- | ---: | -------: | ----------: | -------: | ----------: | ------------: | ---------: |
 | 1 | 0 | Novicia | 1d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
 | 2 | 2.000 | Hija | 2d4 | 10+ | 13+ | 10+ | 16+ | 13+ | 15+ |
 | 3 | 4.000 | Hermana-Iniciada | 3d4 | 10+ | 12+ | 9+ | 15+ | 12+ | 14+ |
@@ -187,22 +187,22 @@ independientemente de su nivel.
 | 7 | 65.000 | Madre | 7d4 | 8+ | 10+ | 7+ | 13+ | 10+ | 12+ |
 | 8 | 130.000 | Madre Reverenciada | 8d4 | 8+ | 10+ | 7+ | 13+ | 10+ | 12+ |
 | 9 | 230.000 | Matriarca | 9d4 | 8+ | 9+ | 6+ | 12+ | 9+ | 11+ |
-| 10 | 330.000 | Matriarca de 10.º nivel | 9d4 + 1* | 7+ | 9+ | 6+ | 12+ | 9+ | 11+ |
-| 11 | 430.000 | Matriarca de 11.º nivel | 9d4 + 2* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
-| 12 | 530.000 | Matriarca de 12.º nivel | 9d4 + 3* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
-| 13 | 630.000 | Matriarca de 13.º nivel | 9d4 + 4* | 6+ | 7+ | 4+ | 10+ | 7+ | 9+ |
+| 10 | 330.000 | Matriarca de 10º nivel | 9d4 + 1* | 7+ | 9+ | 6+ | 12+ | 9+ | 11+ |
+| 11 | 430.000 | Matriarca de 11º nivel | 9d4 + 2* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
+| 12 | 530.000 | Matriarca de 12º nivel | 9d4 + 3* | 7+ | 8+ | 5+ | 11+ | 8+ | 10+ |
+| 13 | 630.000 | Matriarca de 13º nivel | 9d4 + 4* | 6+ | 7+ | 4+ | 10+ | 7+ | 9+ |
 | 14 | 730.000 | Suma Sacerdotisa | 9d4 + 5* | 6+ | 7+ | 4+ | 10+ | 7+ | 9+ |
 
 \* Sin ajuste por Constitución a este bonificador plano.
 
 La progresión de experiencia, títulos y conjuros es la de la *Priestess*
-estándar; el rango de Madre (7.º nivel) coincide con el horizonte que fija el
+estándar; el rango de Madre (7º nivel) coincide con el horizonte que fija el
 precepto de Desposada con la Diosa.
 
 ### Conjuros por nivel
 
-| Nivel | 1.º | 2.º | 3.º | 4.º | 5.º | 6.º |
-|------:|----:|----:|----:|----:|----:|----:|
+| Nivel | 1º | 2º | 3º | 4º | 5º | 6º |
+| ------: | ----: | ----: | ----: | ----: | ----: | ----: |
 | 1 | 2 | – | – | – | – | – |
 | 2 | 3 | – | – | – | – | – |
 | 3 | 3 | 2 | – | – | – | – |
@@ -222,8 +222,8 @@ precepto de Desposada con la Diosa.
 
 **Progresión de competencias:** A 1.er nivel, la sacerdotisa elige una competencia
 de clase de su lista y una competencia general de la lista general. Elige una
-competencia de clase adicional a 4.º, 8.º y 12.º nivel, y una competencia general
-adicional a 5.º, 9.º y 13.º nivel.
+competencia de clase adicional a 4º, 8º y 12º nivel, y una competencia general
+adicional a 5º, 9º y 13º nivel.
 
 **Lista de competencias de clase de la Sacerdotisa de Ishtar:** Alquimia
 (*Alchemy*), Amistad con las bestias (*Beast Friendship*), Bendición divina
@@ -270,7 +270,7 @@ Lore of Aura*) y Sincretismo (*Syncretism*).
 ### Plantillas de clase
 
 | 3d6 | Plantilla | Competencias | Equipo inicial |
-|-----|-----------|--------------|----------------|
+| ----- | ----------- | -------------- | ---------------- |
 | 3–4 | Ermitaña (*Anchorite*) | Magia silenciosa (*Quiet Magic*), Supervivencia (*Survival*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, capa de piel de animal, cinturón de cuero, banda de cuero para el pecho, taparrabos, velo escarlata, botas altas, saco pequeño, odre, 1 semana de raciones de hierro, 7 po (carga 1 4/6 st) |
 | 5–6 | Oráculo (*Oracle*) | Profecía (*Prophecy*), Interpretar: narración (*Performance (storytelling)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), dardos (5), chitón escarlata, velo escarlata, sandalias, saco pequeño, frasco de agua bendita, odre, 1 semana de raciones de hierro, 4 po (carga 1 5/6 st) |
 | 7–8 | Cantora (*Chantress*) | Música mágica (*Magical Music*), Interpretar: canto (*Performance (singing)*) | Símbolo sagrado (estrella de ocho puntas de Ishtar), daga, tocado de sacerdotisa (20 po), chitón escarlata, fajín dorado, velo escarlata, botas altas, mochila, odre, 2 semanas de raciones de hierro, 17 po (carga 2 4/6 st) |
@@ -285,7 +285,7 @@ mismo reparto de una competencia de clase y una general. La lista de armas se
 apoya en las dos clases divinas del artículo «Behind the Veil» de *Axioms* 11:
 
 - El **veildancer nobirano** (*Nobiran Veildancer*, p. 4), la orden secreta de
-  Ianna, la diosa del amor y la guerra del Imperio Auranés —el equivalente de
+  Ianna, la diosa del amor y la guerra del Imperio de Aura —el equivalente de
   Ishtar en la ambientación por defecto de ACKS—: más marcial que esta variante,
   pero con la misma estética de velo y de cortesana sagrada, y con dagas,
   espadas, dardos y látigo entre sus armas.
@@ -299,14 +299,14 @@ dardo, red, porra, honda, bastón y látigo; JJ p. 290) y son todas del Manual
 (RR p. 126): dardos (1d4, 1/6 st, 2 po), dagas (1d4, 1/6 st, 3 po), porras (1d4,
 1/6 st, 1 po, incapacitante: +2 a las maniobras de incapacitación) y látigo
 (1d2, 1/6 st, 5 po). Ninguna plantilla lleva bastón —la sacerdotisa de Ishtar no tiene
-competencia con él, y el estilo a dos manos de la *Priestess* está trocado en
+competencia con él, y el estilo a dos manos de la *Priestess* se ha cambiado por
 Percibir intenciones—; como todas las armas pesan 1/6 st frente a la 1 st del
 bastón sustituido, las cargas son algo menores que en el Manual y se han
 recalculado con la tabla de equipo (RR pp. 126-130); el sobrante en monedas se ha
 ajustado por la diferencia de precio con el bastón. La Sanadora no lleva monedas, como en el
-Manual: su daga cuesta 2 po más que el bastón que sustituye. El chitón y el velo
+Manual: su daga cuesta 2 po más que el bastón que sustituye. El quitón y el velo
 escarlata, como el ajuar de aseo (kohl, aceites), se cuentan como vestidura
-puesta, igual que el tocado, y no suman carga; el modelo de chitón y velo
+puesta, igual que el tocado, y no suman carga; el modelo de quitón y velo
 escarlata viene también del veildancer (*Axioms* 11, p. 6). La Cortesana del Velo
 sustituye a la Beatífica: como Belleza Cautivadora y Seducción ya conceden Aura
 mística y Seducción, la plantilla reparte esas selecciones en Escuchar a
@@ -368,7 +368,7 @@ hospitalidad o los juramentos pronunciados en el lecho.
 
 ### 5. Desposada con la Diosa
 
-Hasta alcanzar el rango de Madre (7.º nivel), la sacerdotisa
+Hasta alcanzar el rango de Madre (7º nivel), la sacerdotisa
 pertenece a Ishtar. Solo puede tener actividad sexual cuando esta genere
 beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
 
@@ -376,7 +376,7 @@ beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
 - **Mantener una relación romántica exclusiva.** El vínculo exclusivo divide la
   devoción debida a la diosa.
 - **Tener hijos.** Debe recurrir a infusiones herbales o purificación divina para
-  permanecer estéril hasta alcanzar el rango de Madre (7.º nivel);
+  permanecer estéril hasta alcanzar el rango de Madre (7º nivel);
   si concibe, el destino de la criatura queda en manos del templo.
 
 ### 6. Abundancia y Voluntad de la Diosa
@@ -397,7 +397,7 @@ El diseño de estos preceptos toma referencias históricas y literarias de la
 Antigüedad para dar cuerpo a la institución religiosa dentro del juego.
 
 | Modelo | Cultura | Paralelo |
-|--------|---------|----------|
+| -------- | --------- | ---------- |
 | **Nadītu** | Mesopotamia (Código de Hammurabi, ca. 1750 a.C.) | Mujeres consagradas a una deidad. Prohibición de tener hijos y reglas estrictas sobre patrimonio y autonomía bajo supervisión institucional. |
 | **Devadasī** | India medieval (siglos VI-XVII) | "Siervas de la deidad", vinculadas ritualmente al templo y a las artes escénicas o musicales, con ingresos ligados al culto. |
 | **Hieródulas de Comana** | Anatolia (Reino del Ponto, s. I a.C.) | Personal de culto vinculado a un gran santuario urbano con fuerte peso económico y ritual, descrito por Estrabón. |
@@ -410,7 +410,7 @@ mesa permite que la clase tenga peso real más allá de una lista de bonificador
 ## La crisis de fe como drama jugable
 
 Quebrantar el voto de pertenencia —por ejemplo, buscando un romance estable o
-una relación exclusiva antes del 7.º nivel— tiene consecuencias directas en el
+una relación exclusiva antes del 7º nivel— tiene consecuencias directas en el
 juego:
 
 1. La sacerdotisa pierde sus poderes divinos.
@@ -443,9 +443,9 @@ Separé las obligaciones de la clase para que cada una cumpla una función clara
 en la campaña:
 
 | Precepto | Qué exige | Qué restringe |
-|----------|-----------|---------------|
+| ---------- | ----------- | --------------- |
 | **3. Rito de la Séptima Noche** | Frecuencia semanal (o vigilia / compensación) | Obligación ritual y de hospitalidad |
-| **5. Voto de Pertenencia** | Solo en beneficio del culto hasta el 7.º nivel | Matrimonio, relaciones exclusivas, hijos |
+| **5. Voto de Pertenencia** | Solo en beneficio del culto hasta el 7º nivel | Matrimonio, relaciones exclusivas, hijos |
 | **6. Abundancia Sagrada** | Gasto mensual ≥ 2x manutención por nivel | Avaricia o uso del encanto contra la fe |
 
 De este modo, la jugadora puede emplear sus poderes tácticos sin trabas
