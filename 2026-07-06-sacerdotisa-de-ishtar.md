@@ -40,8 +40,9 @@ que conservan el eco guerrero de Ishtar.
 El resultado es una clase variante que reemplaza los poderes de la *Priestess*
 estándar — *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al
 dominio de Ishtar: **Belleza Cautivadora**, **Seducción** y **Provocar la
-Pasión**, a los que se suma **Imponer sumisión** (*Compel Submission*) al cambiar
-el estilo de lucha a dos manos por un poder de clase; todo ello junto con
+Pasión**, a los que se suman dos poderes de nivel —**Ganarse voluntades**
+(*Beguile Humanoid*) a 5º y **Cautivar la voluntad** (*Bewitch Humanoid*) a 9º—
+obtenidos al cambiar el estilo de lucha a dos manos; todo ello junto con
 preceptos que adaptan la lógica de las **nadītu** mesopotámicas, las
 **hieródulas** del mundo antiguo y la tradición de las cortesanas consagradas.
 
@@ -106,18 +107,44 @@ Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
 provocada, esta entra inmediatamente en frenesí. Es un poder de control social
 y posicionamiento táctico, no de golpear en primera línea.
 
-### Imponer sumisión (*Compel Submission*)
+### Ganarse voluntades (*Beguile Humanoid*) y Cautivar la voluntad (*Bewitch Humanoid*)
 
-No sustituye a ningún poder de la sacerdotisa estándar: se obtiene al cambiar el
-estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por un
-poder de clase (JJ p. 291). En el Manual de Jueces es un poder de la sacerdotisa
-de Nasga (JJ p. 313); aquí se apoya en Belleza Cautivadora, el equivalente de su
-aura glamurosa. **Una vez por hora**, la sacerdotisa puede lanzar *Word of
-Command* (como el conjuro divino de 1.er nivel, que ya figura en su repertorio)
-con un tiempo de lanzamiento de 1 asalto. Las criaturas *hechizadas*
-(*bewitched*) por Belleza Cautivadora o poderes afines sufren un penalizador de
-**−4 a la tirada de salvación** contra este efecto. La Palabra de Ishtar no es un
-grito de batalla, sino la orden serena de quien ya ha cautivado al oyente.
+No sustituyen a ningún poder de la sacerdotisa estándar: se obtienen al cambiar
+el estilo de lucha a dos manos —el que la *Priestess* gasta en el bastón— por dos
+poderes de clase bloqueados hasta niveles superiores (1 poder inicial → 1 poder a
+5º nivel y 1 poder a 9º; JJ pp. 306-307).
+
+**5º nivel — Ganarse voluntades (*Beguile Humanoid*).** Una vez al día, como
+aptitud mágica (*spell-like ability*), la sacerdotisa puede lanzar *Beguile
+Humanoid* (RR p. 197) sobre un humanoide vivo de menos de 5 DG. Las criaturas ya
+*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
+un penalizador de **−4 a la tirada de salvación** contra este efecto. Si el
+objetivo o sus aliados están siendo amenazados o atacados por la sacerdotisa o
+sus aliados al lanzar el conjuro, recibe un +5 a la salvación. El objetivo ve a
+la sacerdotisa como un amigo querido y camarada de confianza durante un día (o
+hasta que el conjuro se disipe), la interpreta siempre de la forma más
+favorable, puede permitirle entrar en zonas reservadas o cubrir sus actividades,
+y solo la obediencia directa —tratarla como a un autómata o darle órdenes como a
+un sirviente— puede concederle una nueva salvación a criterio del Árbitro. Si
+estalla un combate entre la sacerdotisa y aliados del objetivo, este intenta
+primero desarmarlo verbalmente y luego lucha contra quien inició la violencia,
+con ataques no letales a ser posible. El conjuro ya figura en su repertorio de
+2º nivel; este poder le permite lanzarlo sin gastar espacio y contra objetivos ya
+cautivados por su aura.
+
+**9º nivel — Cautivar la voluntad (*Bewitch Humanoid*).** Una vez al día, con un
+tiempo de lanzamiento de 1 asalto, la sacerdotisa puede lanzar *Bewitch
+Humanoid* (RR p. 198) sobre un humanoide vivo de menos de 9 DG. Las criaturas ya
+*hechizadas* (*bewitched*) por Belleza Cautivadora u otros poderes afines sufren
+también un penalizador de **−4 a la tirada de salvación** contra este efecto. Como
+en el conjuro original, si el objetivo o sus aliados están siendo amenazados o
+atacados por la sacerdotisa o sus aliados al lanzarlo, recibe un +5 a la
+salvación. El
+efecto es el mismo que el de *Beguile Humanoid*, pero dura de forma indefinida
+hasta que el conjuro se disipe o el objetivo supere una salvación; el objetivo
+vuelve a intentarlo cada día si su INT es 13 o más, cada semana si es de 9 a 12,
+y cada mes si es de 8 o menos. Es la forma que tiene la sacerdotisa de fijar
+sobre un alma el vínculo que su aura solo sostiene mientras está presente.
 
 ## La clase según el Manual
 
@@ -143,9 +170,11 @@ Los poderes de clase con los que se empieza a jugar son los tres descritos más
 arriba —Belleza Cautivadora (*Alluring Beauty*), Seducción (*Seduction*) y
 Provocar la Pasión (*Provoke the Passion*)—, que sustituyen a Consolación
 (*Consolation*), Diplomacia (*Diplomacy*) e Imposición de Manos (*Lay on Hands*),
-más Imponer sumisión (*Compel Submission*), descrito arriba, que no sustituye a
-ningún poder: la sacerdotisa lo obtiene al cambiar el estilo de lucha a dos manos
-(el del bastón en la sacerdotisa estándar). La magia divina (*Divine
+más los poderes de nivel descritos arriba —Ganarse voluntades (*Beguile
+Humanoid*) a 5º y Cautivar la voluntad (*Bewitch Humanoid*) a 9º—, que no
+sustituyen a ningún poder: se obtienen al cambiar el estilo de lucha a dos manos
+(el del bastón en la sacerdotisa estándar) por dos poderes bloqueados hasta esos
+niveles (JJ pp. 306-307). La magia divina (*Divine
 Magic*), la pureza del cuerpo (*Purity of the Body*) y la
 teología (*Theology*) permanecen sin cambios: la sacerdotisa manifiesta el poder
 de su diosa en forma de conjuros divinos, es inmune a toda enfermedad —incluidas
@@ -174,8 +203,9 @@ dagas, porras y látigos. No tienen competencia con armadura.
 Tienen competencia con los estilos de lucha de arma única y arma a distancia
 (*missile weapon*), comunes a todas las clases, pero no con el estilo a dos
 manos, el de arma doble ni el de arma y escudo. El estilo a dos manos que la
-sacerdotisa estándar gasta en el bastón se ha canjeado por su poder de clase
-Imponer sumisión (*Compel Submission*).
+sacerdotisa estándar gasta en el bastón se ha canjeado por dos poderes de clase
+que se desbloquean a 5º y 9º nivel: Ganarse voluntades (*Beguile Humanoid*) y
+Cautivar la voluntad (*Bewitch Humanoid*).
 
 **Progresión de combate:** Las sacerdotisas mejoran su tirada de ataque solo dos
 puntos cada seis niveles de experiencia: 10+ en los niveles 1–3, 9+ en 4–6, 8+ en
@@ -362,7 +392,8 @@ dardo, red, porra, honda, bastón y látigo; JJ p. 290) y son todas del Manual
 1/6 st, 1 po, incapacitante: +2 a las maniobras de incapacitación) y látigo
 (1d2, 1/6 st, 5 po). Ninguna plantilla lleva bastón —la sacerdotisa de Ishtar no tiene
 competencia con él, y el estilo a dos manos de la *Priestess* se ha cambiado por
-Imponer sumisión—; como todas las armas pesan 1/6 st frente a la 1 st del
+los poderes Ganarse voluntades y Cautivar la voluntad—; como todas las armas
+pesan 1/6 st frente a la 1 st del
 bastón sustituido, las cargas son algo menores que en el Manual y se han
 recalculado con la tabla de equipo (RR pp. 126-130); el sobrante en monedas se ha
 ajustado por la diferencia de precio con el bastón. La Sanadora no lleva monedas, como en el
